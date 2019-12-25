@@ -5,43 +5,24 @@ by [AEonAX](https://github.com/XEonAX)
 
 ## Supported devices
 Supports:
-
-beryllium
-
-dipper
-
-[polaris](https://github.com/nckmml/ANXCamera/wiki/Mi-Mix-2S-(polaris))
-
-perseus
-
-[cepheus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-(cepheus))
-
-[lavender](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-7-(lavender))
-
-violet
-
-whyred
-
-equuleus
-
-[raphael](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-Pro-&-Mi-9T-Pro-(raphael))
-
-platina
-
-tulip
-
-gemini
-
-grus
-
-sirius
-
-[davinci](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-&-Mi-9T-(davinci))
-
-pyxis
-
-laurus
-
+* beryllium
+* dipper
+* [polaris](https://github.com/nckmml/ANXCamera/wiki/Mi-Mix-2S-(polaris))
+* perseus
+* [cepheus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-(cepheus))
+* [lavender](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-7-(lavender))
+* violet
+* whyred
+* equuleus
+* [raphael](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-Pro-&-Mi-9T-Pro-(raphael))
+* platina
+* tulip
+* gemini
+* grus
+* sirius
+* [davinci](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-&-Mi-9T-(davinci))
+* pyxis
+* laurus
 
 Pending Test:
 
