@@ -24,7 +24,7 @@ whyred
 
 equuleus
 
-raphael
+[raphael](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-Pro-&-Mi-9T-Pro-(raphael))
 
 platina
 
