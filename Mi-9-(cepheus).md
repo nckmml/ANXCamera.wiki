@@ -5,4 +5,5 @@ All AOSP based Roms for cepheus so far are reported to be compatible with ANXCam
 It's recommended to use the 48MPFix for your Android Version.
 
 ## Versions
-ANXCamera 158 is reported to be fully working with all features when using 48MPFix. Without it 48MP mode only gives 2.1 MP photos and portrait mode is crashing.
+*ANXCamera 158 is reported to be fully working with all features when using 48MPFix. Without it 48MP mode only gives 2.1 MP photos and portrait mode is crashing.
+*ANXCamera 163 has UI Scaling problems
