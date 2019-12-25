@@ -1,1 +1,48 @@
-Welcome to the ANXCamera wiki!
+# ANXCamera
+by [AEonAX](https://github.com/XEonAX)
+
+[Changelogs](https://github.com/nckmml/ANXCamera/wiki/ANXCamera-Changelogs)
+
+## Supported devices
+Supports:
+
+beryllium
+
+dipper
+
+[polaris](https://github.com/nckmml/ANXCamera/wiki/Mi-Mix-2S-(polaris))
+
+perseus
+
+[cepheus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-(cepheus))
+
+[lavender](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-7-(lavender))
+
+violet
+
+whyred
+
+equuleus
+
+raphael
+
+platina
+
+tulip
+
+gemini
+
+grus
+
+sirius
+
+[davinci](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-&-Mi-9T-(davinci))
+
+pyxis
+
+laurus
+
+
+Pending Test:
+
+cactus cereus laurel_sprout lotus nitrogen onc riva rosy tiare ursa chiron jason mido sagit sakura vince wayne tissot gingko begonia jasmine_sprout daisy_sprout ysl
