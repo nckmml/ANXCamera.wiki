@@ -12,7 +12,7 @@ Supports:
 * [cepheus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-(cepheus))
 * [lavender](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-7-(lavender))
 * violet
-* whyred
+* [whyred](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-5-(whyred))
 * equuleus
 * [raphael](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-Pro-&-Mi-9T-Pro-(raphael))
 * platina
