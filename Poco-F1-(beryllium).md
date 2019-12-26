@@ -1,0 +1,14 @@
+## Compatible Roms
+Android 10:
+* Paranoid Android
+* ReloadedOS
+* SyberiaOS
+* AEX
+
+## Recommended Addons
+It is recommended to flash 48MPFix for your Android version. Might even be needed to get ANXCamera working at all.
+
+## Versions
+* 163 works without scaling issues
+* 160 works without scaling issues
+* 158 is mostly working
