@@ -1,3 +1,12 @@
+## v164: AOSP
+Based on old raphael996 base, Not experimental
+
+Fixes Front Portrait for Poco, Mi8, Mix2s
+
+Fix Watermark for andromeda, ginkgo, begonia
+
+ANXVendorLibs Might not be required
+
 ## v163: AOSP
 Magic for Poco, Mi9/T, K20/P, Mi8, Mix2s
 
