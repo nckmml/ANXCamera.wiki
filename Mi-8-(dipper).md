@@ -7,5 +7,6 @@
 It's recommended to use the 48MPFix for your Android Version.
 
 ## Versions
-* ANXCamera 158 is almost fully working, portrait mode on rear camera works with 48MPFix. Front camera portrait is broken.
+* ANXCamera 164 is mostly working. Night Mode is broken. 120fps slowmo is broken.
+* ANXCamera 158 is almost fully working, portrait mode on rear camera works with 48MPFix. Front camera portrait is broken. 120fps slowmo is broken.
 * ANXCamera 157 is reported to be fully working
