@@ -4,10 +4,10 @@
 * EvolutionX 10
 
 ## Recommended Addons
-It's recommended to use the 48MPFix for your Android Version.
+It's recommended to use the ANXCustLibs for your Android Version.
 
 ## Versions
 Pixel Experience 10:
-* ANXCamera 157: Almost Fully working with 48MP Fix. Custom watermark broken.
-* ANXCamera 164: Mostly working with 48MP Fix. 120fps slow motion, custom watermark and RAW in pro mode broken.
+* ANXCamera 157: Almost Fully working with ANXCustLibs. Custom watermark broken.
+* ANXCamera 164: Mostly working with ANXCustLibs. 120fps slow motion, custom watermark and RAW in pro mode broken.
 
