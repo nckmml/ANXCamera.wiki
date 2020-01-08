@@ -3,6 +3,7 @@
 * Pixel Experience 10
 * Havoc 3.x
 * LineageOS 16
+* RevengeOS
 
 ## Recommended Addons
 It's recommended to use the 48MPFix for your Android Version.
