@@ -8,7 +8,7 @@ Android 10:
 * HavocOS
 
 ## Recommended Addons
-It is recommended to flash 48MPFix for your Android version. Might even be needed to get ANXCamera working at all.
+It is recommended to flash 48MPFix or ANXCustLibs for your Android version. Might even be needed to get ANXCamera working at all. For 163 and above, VendorLibs is recommended.
 
 ## Versions
 * 163 works without scaling issues
