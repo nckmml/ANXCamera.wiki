@@ -1,5 +1,6 @@
 ## Compatible Roms
 * EvolutionX 3.x
+* HavocOS 3.x
 
 ## Recommended Addons
 
