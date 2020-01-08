@@ -4,6 +4,8 @@ Android 10:
 * ReloadedOS
 * SyberiaOS
 * AEX
+* EvolutionX
+* HavocOS
 
 ## Recommended Addons
 It is recommended to flash 48MPFix for your Android version. Might even be needed to get ANXCamera working at all.
