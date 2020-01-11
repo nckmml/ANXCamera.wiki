@@ -4,6 +4,7 @@
 * Havoc 3.x
 * LineageOS 16
 * RevengeOS
+* Paranoid Android
 
 ## Recommended Addons
 It's recommended to use the 48MPFix for your Android Version.
