@@ -5,6 +5,7 @@
 * LineageOS 16
 * RevengeOS
 * Paranoid Android
+* Evolution X
 
 ## Recommended Addons
 It's recommended to use the 48MPFix for your Android Version.
