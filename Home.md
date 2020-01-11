@@ -23,6 +23,7 @@ Supports:
 * [davinci](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-&-Mi-9T-(davinci))
 * pyxis
 * laurus
+* [laurel_sprout](https://github.com/nckmml/ANXCamera/wiki/laurel_sprout(laurel_sprout))
 
 Pending Test:
 
