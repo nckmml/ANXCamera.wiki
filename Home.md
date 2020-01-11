@@ -27,4 +27,4 @@ Supports:
 
 Pending Test:
 
-cactus cereus laurel_sprout lotus nitrogen onc riva rosy tiare ursa chiron jason mido sagit sakura vince wayne tissot gingko begonia jasmine_sprout daisy_sprout ysl
+cactus cereus lotus nitrogen onc riva rosy tiare ursa chiron jason mido sagit sakura vince wayne tissot gingko begonia jasmine_sprout daisy_sprout ysl
