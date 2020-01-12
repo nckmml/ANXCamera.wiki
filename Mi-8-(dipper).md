@@ -6,6 +6,7 @@
 * RevengeOS
 * Paranoid Android
 * Evolution X
+* AOSiP Derpfest
 
 ## Recommended Addons
 It's recommended to use the 48MPFix for your Android Version.
