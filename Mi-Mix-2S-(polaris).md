@@ -3,6 +3,7 @@
 * Pixel Rom
 * EvolutionX 10
 * HavocOS 3.x
+* RevengeOS
 
 ## Recommended Addons
 It's recommended to use the ANXCustLibs for your Android Version.
