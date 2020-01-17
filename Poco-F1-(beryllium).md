@@ -6,6 +6,7 @@ Android 10:
 * AEX
 * EvolutionX
 * HavocOS
+* CrDroid
 
 ## Recommended Addons
 It is recommended to flash 48MPFix or ANXCustLibs for your Android version. Might even be needed to get ANXCamera working at all. For 163 and above, VendorLibs is recommended.
