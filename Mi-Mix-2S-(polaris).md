@@ -4,6 +4,7 @@
 * EvolutionX 10
 * HavocOS 3.x
 * RevengeOS
+* ExtendedUI
 
 ## Recommended Addons
 It's recommended to use the ANXCustLibs for your Android Version.
