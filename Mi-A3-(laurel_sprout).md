@@ -1,6 +1,5 @@
 ## Compatible Roms
 * Pixel Experience 10
-Recommended Addons
 ## Recommended Addons
 It's recommended to use the 48MPFix for Android 10
 ## Versions
