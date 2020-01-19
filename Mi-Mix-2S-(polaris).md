@@ -10,7 +10,6 @@
 It's recommended to use the ANXCustLibs for your Android Version.
 
 ## Versions
-Pixel Experience 10:
 * ANXCamera 157: Almost Fully working with ANXCustLibs. Custom watermark broken.
 * ANXCamera 164: Mostly working with ANXCustLibs. 120fps slow motion, custom watermark and RAW in pro mode broken.
 
