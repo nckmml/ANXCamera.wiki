@@ -6,5 +6,5 @@
 None.
 
 ## Versions
-* ANXCamera 164 is mostly working
+* ANXCamera 164 is mostly working. Panorama mode is broken.
 * ANXCamera 163 has UI Scaling problems
