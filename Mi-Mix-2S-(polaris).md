@@ -5,6 +5,7 @@
 * HavocOS 3.x
 * RevengeOS
 * ExtendedUI
+* MSM Xtended
 
 ## Recommended Addons
 It's recommended to use the ANXCustLibs for your Android Version.
@@ -12,4 +13,3 @@ It's recommended to use the ANXCustLibs for your Android Version.
 ## Versions
 * ANXCamera 157: Almost Fully working with ANXCustLibs. Custom watermark broken.
 * ANXCamera 164: Mostly working with ANXCustLibs. 120fps slow motion, custom watermark and RAW in pro mode broken.
-
