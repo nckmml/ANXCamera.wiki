@@ -1,8 +1,8 @@
 ## Compatible Roms
-* Pixel Experience 10
+* Pixel Experience
 * Pixel Rom
-* EvolutionX 10
-* HavocOS 3.x
+* EvolutionX
+* HavocOS
 * RevengeOS
 * ExtendedUI
 * MSM Xtended
