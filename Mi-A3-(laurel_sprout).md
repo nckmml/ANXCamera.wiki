@@ -1,5 +1,6 @@
 ## Compatible Roms
 * Pixel Experience 10
+* HavocOS
 * PixysOS
 ## Recommended Addons
 It's recommended to use the 48MPFix for Android 10
