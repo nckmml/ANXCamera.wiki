@@ -9,7 +9,7 @@ Android 10:
 * CrDroid
 
 ## Recommended Addons
-It is recommended to flash 48MPFix or ANXCustLibs for your Android version. Might even be needed to get ANXCamera working at all. For 163 and above, VendorLibs is recommended.
+It is recommended to flash 48MPFix or ANXCustLibs for your Android version. Might even be needed to get ANXCamera working at all. For 163, VendorLibs is recommended.
 
 ## Versions
 * 163 works without scaling issues
