@@ -7,7 +7,7 @@
 * ExtendedUI
 * MSM Xtended
 * LineageOS 17.1
-• ArrowOS
+* ArrowOS
 
 ## Recommended Addons
 It's recommended to use the ANXCustLibsQ for fix Portrait and Panorama bug. Note that if still doesn't work you need to set SElinux to Permissive.
