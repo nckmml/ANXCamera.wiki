@@ -7,7 +7,7 @@
 * Paranoid Android
 * Evolution X
 * AOSiP Derpfest
-* CRDroid
+* CrDroid
 * IonOS
 
 ## Recommended Addons
