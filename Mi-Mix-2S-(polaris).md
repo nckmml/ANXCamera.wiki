@@ -1,13 +1,5 @@
 ## Compatible Roms
-* Pixel Experience
-* Pixel Rom
-* EvolutionX
-* HavocOS
-* RevengeOS
-* ExtendedUI
-* MSM Xtended
-* LineageOS 17.1
-* ArrowOS
+* All AOSP 10 Roms
 
 ## Recommended Addons
 It's recommended to use the ANXCustLibsQ for fix Portrait and Panorama bug. Note that if still doesn't work you need to set SElinux to Permissive.
