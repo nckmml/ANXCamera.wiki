@@ -1,3 +1,47 @@
+## v171: AOSP
+Enabled SuperEIS for davinci, davinciin, raphael, raphaelin, cepheus, ginkgo
+
+Enabled document mode for cepheus, davinci, davinciin, dipper, ginkgo, polaris, raphael, raphaelin, violet
+
+Fixed kalaidoscope for non-india devices and enabled for violet, ginkgo
+
+Fixed custom watermark for dipper, polaris, violet and added new custom watermark files for raphael, raphelin, cepheus, ginkgo, violet
+
+Removed HandGessture, fixes poco frontmirror
+
+Fixed Preferences
+
+ANXMimoji No longer needed So uninstall it
+
+## v170: AOSP
+Customizable Watermarks for few devices
+
+Fixed F-Stop Slider in PRO Mode
+
+Attempted Fix for Mimoji
+
+Now uses ro.product.vendor.device instead of ro.product.device
+
+Enabled VLOG and Kaleidoscope for more devices
+
+## v169: AOSP
+New Icon thanks to @rshbfn
+
+Port based on miui_PHOENIXININGlobal_V11.0.4.0.QGHINXM_fad80cd58f_10.0
+
+Filters Fixed
+
+EV slider in PRO Mode
+
+Fixed Mimoji
+
+Added Docs Mode
+
+Added Kaleidoscope
+
+Added VLOG mode
+
+
 ## v166: AOSP
 Add Willow support, Add back Tucana support
 
