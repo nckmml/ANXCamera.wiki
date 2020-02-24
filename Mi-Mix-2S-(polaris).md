@@ -2,7 +2,7 @@
 * All AOSP 10 Roms
 
 ## Recommended Addons
-* It's recommended to use the ANXVendorLibs v169. Use ANXCustLibsQ v160 for fix Portrait bug. Note that if still doesn't work you need to set SElinux to Permissive.
+* It's recommended to use ANXVendorLibs v169. Use ANXCustLibsQ v160 for fix Portrait bug. Note that if still doesn't work you need to set SElinux to Permissive.
 
 ## Versions
 * ANXCamera v171: Almost Fully working. 120fps Slowmotion, Docs Mode (?), Age & Gender and Magic Mirror in Portrait Mode are broken.
