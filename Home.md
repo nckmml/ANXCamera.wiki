@@ -18,7 +18,7 @@ Supports:
 * platina
 * tulip
 * gemini
-* grus
+* [grus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-SE-(grus))
 * sirius
 * [davinci](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-&-Mi-9T-(davinci))
 * pyxis
