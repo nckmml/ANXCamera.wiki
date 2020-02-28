@@ -1,0 +1,1 @@
+If ANXCamera only shows black on this device, you might have to set SELinux to enforcing.
