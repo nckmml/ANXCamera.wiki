@@ -19,7 +19,7 @@ Supports:
 * tulip
 * gemini
 * [grus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-SE-(grus))
-* sirius
+* [sirius](https://github.com/nckmml/ANXCamera/wiki/Mi-8-SE-(Sirius))
 * [davinci](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-&-Mi-9T-(davinci))
 * pyxis
 * laurus
