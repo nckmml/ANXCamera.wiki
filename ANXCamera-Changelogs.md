@@ -1,3 +1,7 @@
+## v172: AOSP
+Reverted MIUI Breaking Change
+New Big Pixxel Mode
+
 ## v171: AOSP
 Enabled SuperEIS for davinci, davinciin, raphael, raphaelin, cepheus, ginkgo
 
