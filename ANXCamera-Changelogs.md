@@ -1,9 +1,15 @@
-## v172: AOSP
+## v174 AOSP P and Q:
+Fixed the 173 Bork, Notch Support
+
+## v173 AOSP P and Q:
+Added Pie Support, Added VLOG to Violet, Lavender, Improvements for YSL, Faster Experimentation for features, Ping us here to know more about this experiments
+
+## v172: AOSP Q
 Reverted MIUI Breaking Change
 
 New Big Pixxel Mode
 
-## v171: AOSP
+## v171: AOSP Q
 Enabled SuperEIS for davinci, davinciin, raphael, raphaelin, cepheus, ginkgo
 
 Enabled document mode for cepheus, davinci, davinciin, dipper, ginkgo, polaris, raphael, raphaelin, violet
@@ -18,7 +24,7 @@ Fixed Preferences
 
 ANXMimoji No longer needed So uninstall it
 
-## v170: AOSP
+## v170: AOSP Q
 Customizable Watermarks for few devices
 
 Fixed F-Stop Slider in PRO Mode
@@ -29,7 +35,7 @@ Now uses ro.product.vendor.device instead of ro.product.device
 
 Enabled VLOG and Kaleidoscope for more devices
 
-## v169: AOSP
+## v169: AOSP Q
 New Icon thanks to @rshbfn
 
 Port based on miui_PHOENIXININGlobal_V11.0.4.0.QGHINXM_fad80cd58f_10.0
