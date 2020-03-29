@@ -1,3 +1,5 @@
+* If video mode is crashing disable image stabilization. If you can't enter the settings because the app crashes, disable it from short video mode.
+
 ## Compatible Roms
 * EvolutionX 3.x
 * HavocOS 3.x
