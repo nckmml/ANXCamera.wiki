@@ -1,3 +1,6 @@
+## v175 AOSP P and Q:
+CheatCodes Path Changed so as to not require root, User needs to give permission manually 
+
 ## v174 AOSP P and Q:
 Fixed the 173 Bork, Notch Support
 
