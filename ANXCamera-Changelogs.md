@@ -1,3 +1,7 @@
+## v177 AOSP P and Q:
+Add Phoenix, Unlock Mimoji for Global Miui 
+Give Permissions Manually
+
 ## v175 AOSP P and Q:
 CheatCodes Path Changed so as to not require root, User needs to give permission manually 
 
