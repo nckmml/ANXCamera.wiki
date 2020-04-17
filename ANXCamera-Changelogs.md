@@ -1,3 +1,6 @@
+## v179 AOSP P and Q:
+Add 55 More Devices, Add device codename logging to firebase, Use ANXMODEL instead of Build.Model
+
 ## v178 AOSP P and Q:
 Add Phoenix and Wayne Features, Add Firebase Analytics, Add Permissions Asker
 
