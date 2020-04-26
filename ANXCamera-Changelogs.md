@@ -1,3 +1,10 @@
+## V180 AOSP P and Q:
+Decoupled Android One Cheat,
+Added anx_glo and anx_intl cheat,
+Try to fix last mode launch from Lock Screen,
+Added 32Bit Libs, Pine Support, Updated Whyred Support
+Use along with ANXCamera Pro v88 (Pending Release)
+
 ## v179 AOSP P and Q:
 Add 55 More Devices, Add device codename logging to firebase, Use ANXMODEL instead of Build.Model
 
