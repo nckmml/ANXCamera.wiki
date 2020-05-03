@@ -1,4 +1,4 @@
-## V180 AOSP P and Q:
+## v180 AOSP P and Q:
 Decoupled Android One Cheat,
 Added anx_glo and anx_intl cheat,
 Try to fix last mode launch from Lock Screen,
