@@ -1,7 +1,7 @@
-## v182 AOSP P and Q:
+## v182 AOSP Q:
 HEIF Disabled by default, anx_india and anx_china cheats added to support region specific features
 
-## v181 AOSP P and Q:
+## v181 AOSP Q:
 Based on Mi 10 Pro, First Miui 12 Camera Build
 
 ## v180 AOSP P and Q:
@@ -9,7 +9,7 @@ Decoupled Android One Cheat,
 Added anx_glo and anx_intl cheat,
 Try to fix last mode launch from Lock Screen,
 Added 32Bit Libs, Pine Support, Updated Whyred Support
-Use along with ANXCamera Pro v88 (Pending Release)
+Use along with ANXCamera Pro v88, **Final P Build**
 
 ## v179 AOSP P and Q:
 Add 55 More Devices, Add device codename logging to firebase, Use ANXMODEL instead of Build.Model
