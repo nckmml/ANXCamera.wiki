@@ -1,7 +1,5 @@
 ## v182 AOSP P and Q:
-Add anx_india
-Add anx_china
-Disable heif
+Add anx_india, add anx_china and disable HEIF
 
 ## v181 AOSP P and Q:
 Initial release of MIUI 12 camera UI
