@@ -1,8 +1,8 @@
 ## v182 AOSP P and Q:
-Add anx_india, add anx_china and disable HEIF
+HEIF Disabled by default, anx_india and anx_china cheats added to support region specific features
 
 ## v181 AOSP P and Q:
-Initial release of MIUI 12 camera UI
+Based on Mi 10 Pro, First Miui 12 Camera Build
 
 ## v180 AOSP P and Q:
 Decoupled Android One Cheat,
