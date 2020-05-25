@@ -1,3 +1,11 @@
+## v182 AOSP P and Q:
+Add anx_india
+Add anx_china
+disable heif
+
+## v181 AOSP P and Q:
+Initial release of MIUI 12 camera UI
+
 ## v180 AOSP P and Q:
 Decoupled Android One Cheat,
 Added anx_glo and anx_intl cheat,
