@@ -12,7 +12,7 @@ Added 32Bit Libs, Pine Support, Updated Whyred Support
 Use along with ANXCamera Pro v88, **Final P Build**
 
 ## v179 AOSP P and Q:
-Add 55 More Devices, Add device codename logging to firebase, Use ANXMODEL instead of Build.Model
+[Add 55 More Devices](https://t.me/ANXMiuiCameraChat/230939), Add device codename logging to firebase, Use ANXMODEL instead of Build.Model
 
 ## v178 AOSP P and Q:
 Add Phoenix and Wayne Features, Add Firebase Analytics, Add Permissions Asker
