@@ -1,3 +1,7 @@
+## v183 Q:
+Fixed missing features files thanks to @sarveshrulz, Fixed Document Mode and IDCard Scanner, Added RealmeXT RMX1921 thanks to @officialpro
+**Note:** Bug reports for Realme won't be entertained in this group
+
 ## v182 AOSP Q:
 HEIF Disabled by default, anx_india and anx_china cheats added to support region specific features
 
