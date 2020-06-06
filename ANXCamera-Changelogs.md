@@ -1,3 +1,6 @@
+## v184 Q:
+Fix bootloop coz of missing priv app permissions of ANXExtraPhoto thanks to @rcstar6696
+
 ## v183 Q:
 Fixed missing features files thanks to @sarveshrulz, Fixed Document Mode and IDCard Scanner, Added RealmeXT RMX1921 thanks to @officialpro
 **Note:** Bug reports for Realme won't be entertained in this group
