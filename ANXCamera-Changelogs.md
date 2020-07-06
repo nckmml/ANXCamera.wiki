@@ -1,3 +1,6 @@
+## v185 Q:
+Add joyeuse and excalibur, add RMX1971, RMX1992L1, add riru storage isolation module support, add missing raphelin and davincin to no-notch models, disable Tiktok Stickers for all devices, avoid crashing of short video mode, add Curtana
+
 ## v184 Q:
 Fix bootloop coz of missing priv app permissions of ANXExtraPhoto thanks to @rcstar6696
 
