@@ -1,5 +1,5 @@
-## Compatible Roms
-* Should work with all AOSP 10 Roms
+## Compatible Rom
+* Should work with all AOSP 10 rom
 * May work on MIUI, but please don't report bugs if there's any 
 * V180 is the last build for Android Pie
 
