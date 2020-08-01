@@ -1,4 +1,4 @@
-![**Xiaomi Mi Mix 2S #polaris**](https://i.ibb.co/3fjDRJV/FAVPNG-xiaomi-mi-mix-2s-qualcomm-snapdragon-Wtksm1r-B.png)
+![**Mi Mix 2S #polaris**](https://i.ibb.co/3fjDRJV/FAVPNG-xiaomi-mi-mix-2s-qualcomm-snapdragon-Wtksm1r-B.png)
 
  ## Compatible Roms
 * Should work with all AOSP 10 rom
@@ -25,6 +25,8 @@ Night mode - shot a normal photo<br>
 * ANXCamera v171: Almost Fully working. 120fps slow motion, Docs Mode (?), Age & Gender and Magic Mirror in Portrait Mode are broken.
 * ANXCamera 157: Almost Fully working with ANXCustLibs. Custom watermark broken.
 * ANXCamera 164: Mostly working with ANXCustLibs. 120fps slow motion, custom watermark and RAW in pro mode broken.
+
+> <br> You can find ANXCamera [here](https://camera.aeonax.com/#predownloads).
 
  ## ANXCamera Pro
 This app will help you to unlock new features and modes in ANXCamera.
