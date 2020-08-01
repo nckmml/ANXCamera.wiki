@@ -1,14 +1,14 @@
 ![](https://i.ibb.co/3fjDRJV/FAVPNG-xiaomi-mi-mix-2s-qualcomm-snapdragon-Wtksm1r-B.png)
 
-## Compatible Rom
+## Compatible Roms
 * Should work with all AOSP 10 rom
 * May work on MIUI, but please don't report bugs if there's any 
 * V180 is the last build for Android Pie
 
-## Recommended Addons
+## Recommended Add-ons
 * It's required ANXFramework v190 and ANXCustLibsQ v160. In case Portrait mode don't work, you need to set SElinux to Permissive.
 
-## Versions
+## Suggested Versions
 * ANXCamera v190: Almost fully working. AI (seems to work only with faces?), night mode and 120fps slow motion are broken.
 ------------------------------------
 * ANXCamera v179: Almost Fully working. 120fps slow motion, Docs Mode (?) and Age & Gender are broken.
