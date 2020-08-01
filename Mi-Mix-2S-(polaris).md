@@ -15,3 +15,10 @@
 * ANXCamera v171: Almost Fully working. 120fps slow motion, Docs Mode (?), Age & Gender and Magic Mirror in Portrait Mode are broken.
 * ANXCamera 157: Almost Fully working with ANXCustLibs. Custom watermark broken.
 * ANXCamera 164: Mostly working with ANXCustLibs. 120fps slow motion, custom watermark and RAW in pro mode broken.
+
+ ## ANXCamera Pro
+Enable new experimental features! Play around with uninvestigated cheatcodes and discover stuff nobody even knew is there!
+
+* Please don't report bugs around experimental features that are not enabled by default.
+
+[Google Play Store link](https://play.google.com/store/apps/details?id=com.aeonax.camerapro)
