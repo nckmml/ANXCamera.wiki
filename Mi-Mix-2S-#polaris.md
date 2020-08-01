@@ -39,6 +39,10 @@ This app will help you to unlock new features and modes in ANXCamera.
 * Best Portrait Size <br>
 > Set Best Portrait Size **True** <br>
 
+* Kaleidoscope <br>
+> Set ANX India **True**<br>
+> Set Kaleidoscope **True**<br>
+
 * Long exposure mode <br>
 > Set c_28196_0x0005 **True** <br>
 **Note:** if you tap on "ⓘ" button the app crashes, so don't do it. <br>
