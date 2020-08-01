@@ -19,7 +19,7 @@ In case Portrait Mode doesn't work, you need to set SElinux Permissive. Flash Pe
 
 > AI - seems to work only with faces <br>
 Night mode - shot a normal photo<br>
-120fps slow motion - broken on aosp <br>
+120fps slow motion - broken with AOSP rom <br>
 ----------------------------------
 * ANXCamera v179: Almost Fully working. 120fps slow motion, Docs Mode (?) and Age & Gender are broken.
 * ANXCamera v171: Almost Fully working. 120fps slow motion, Docs Mode (?), Age & Gender and Magic Mirror in Portrait Mode are broken.
