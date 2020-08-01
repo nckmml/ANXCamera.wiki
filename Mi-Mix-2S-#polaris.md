@@ -43,7 +43,7 @@ This app will help you to unlock new features and modes in ANXCamera.
 > Set ANX India **True**<br>
 > Set Kaleidoscope **True**<br>
 
-* Long exposure mode <br>
+* Long Exposure mode <br>
 > Set Long Exposure **True** <br>
 **Note:** if you tap on "ⓘ" button the app crashes, so don't do it. <br>
 
