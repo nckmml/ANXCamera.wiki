@@ -6,7 +6,9 @@
 * V180 is the last build for Android Pie
 
  ## Recommended Add-ons
-* ANXFramework v190 and ANXCustLibsQ v160 are required. In case Portrait Mode don't work, you need to set SElinux to Permissive. You can flash Permissiver module via Magisk Manager.
+* ANXFramework v190 <br>
+* ANXCustLibsQ v160 <br>
+In case Portrait Mode don't work, you need to set SElinux Permissive. You can flash Permissiver module via Magisk Manager.
 
  ## Tested Versions
 * ANXCamera v190: Almost fully working. AI (seems to work only with faces?), night mode and 120fps slow motion are broken.
