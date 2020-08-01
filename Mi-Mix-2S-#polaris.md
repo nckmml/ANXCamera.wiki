@@ -31,4 +31,4 @@ This app will help you to unlock new features and modes in ANXCamera.
 > Set Widelens in Vlog **False** <br>
 
 * Long exposure <br>
-> c_28196_0x0005 <br>
+> Set c_28196_0x0005 **True** <br>
