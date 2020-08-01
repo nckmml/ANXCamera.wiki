@@ -41,6 +41,9 @@ This app will help you to unlock new features and modes in ANXCamera.
 * MiMovie <br>
 > Set MiMovie **True** <br>
 
+* Pic Flaw Tips<br>
+> Set Pic Flaw Tips **True** <br>
+
 * Portrait Lightning Back <br>
 > Set Portrait Lightning Back **True** <br>
 
