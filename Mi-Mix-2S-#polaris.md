@@ -48,3 +48,6 @@ This app will help you to unlock new features and modes in ANXCamera.
 
 * RealTime Filters<br>
 > Set RealTime Filters **True** <br>
+
+* Timed burst shot<br>
+> Set c_17042_0x0003 **True** <br>
