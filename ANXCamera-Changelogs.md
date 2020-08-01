@@ -1,3 +1,6 @@
+## v190 Q:
+Complete Re-port from Poco F2 Pro 20.7.2, introducing new long exposure feature as recently featured on [xda-developers](https://www.xda-developers.com/xiaomi-testing-google-camera-astrophotography-mode-miui-12-camera/), introducing ANXFrameworks which should be installed along ANXCamera
+
 ## v185 Q:
 Add joyeuse and excalibur, add RMX1971, RMX1992L1, add riru storage isolation module support, add missing raphelin and davincin to no-notch models, disable Tiktok Stickers for all devices, avoid crashing of short video mode, add Curtana
 
