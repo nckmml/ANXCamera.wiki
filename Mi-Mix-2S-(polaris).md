@@ -1,4 +1,4 @@
-![**Xiaomi Mi Mix 2S (polaris)**](https://i.ibb.co/3fjDRJV/FAVPNG-xiaomi-mi-mix-2s-qualcomm-snapdragon-Wtksm1r-B.png)
+![**Xiaomi Mi Mix 2S [polaris]**](https://i.ibb.co/3fjDRJV/FAVPNG-xiaomi-mi-mix-2s-qualcomm-snapdragon-Wtksm1r-B.png)
 
  ## Compatible Roms
 * Should work with all AOSP 10 rom
