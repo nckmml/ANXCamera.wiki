@@ -8,7 +8,7 @@
  ## Recommended Add-ons
 * ANXFramework v190 <br>
 * ANXCustLibsQ v160 <br>
-In case Portrait Mode don't work, you need to set SElinux Permissive. You can flash Permissiver module via Magisk Manager.
+In case Portrait Mode doesn't work, you need to set SElinux Permissive. You can flash Permissiver module via Magisk Manager.
 
  ## Tested Versions
 * ANXCamera v190: Almost fully working. AI (seems to work only with faces?), night mode and 120fps slow motion are broken.
