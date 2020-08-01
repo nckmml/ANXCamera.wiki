@@ -25,6 +25,10 @@ This app will help you to unlock new features and modes in ANXCamera.
 
  # Tested Codes
 
+* AI watermark <br>
+> Set ANX India **True** <br>
+> Set AI watermark **True** <br>
+
 * Dynamic shots <br>
 > Set Dynamic shots **True** <br>
 
