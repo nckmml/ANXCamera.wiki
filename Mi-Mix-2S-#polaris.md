@@ -39,3 +39,6 @@ This app will help you to unlock new features and modes in ANXCamera.
 
 * MAX DURATION 4K<br>
 > Set MAX DURATION 4K **True** <br>
+
+* Pro>Video ISO6400<br>
+> Set Pro>Video ISO6400 **True** <br>
