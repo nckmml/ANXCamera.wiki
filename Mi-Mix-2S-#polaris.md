@@ -34,7 +34,7 @@ This app will help you to unlock new features and modes in ANXCamera.
 
 * Documents Mode<br>
 > Set Documents Mode **True** <br>
-**Note:** enhanced feature crash, don't use it. <br>
+**Note:** B&W and Enhanced feature crashes, don't use it. <br>
 
 * Best Portrait Size <br>
 > Set Best Portrait Size **True** <br>
