@@ -13,7 +13,7 @@ In case Portrait Mode doesn't work, you need to set SElinux Permissive. You can 
  ## Tested Versions
 * ANXCamera v190: Almost fully working. 
 
-<br> Bugs: <br>
+<br> **Bugs:** <br>
 
 > AI (seems to work only with faces?) <br>
 Night mode <br>
