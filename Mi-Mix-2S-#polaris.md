@@ -34,4 +34,5 @@ This app will help you to unlock new features and modes in ANXCamera.
 > Set c_28196_0x0005 **True** <br>
 **Note:** if you tap on "ⓘ" button the app crashes, so don't do it. <br>
 
-* Best portrait size <br>
+* Best Portrait Size <br>
+> Set Best Portrait Size **True** <br>
