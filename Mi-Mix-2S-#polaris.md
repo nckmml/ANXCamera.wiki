@@ -11,7 +11,10 @@
 In case Portrait Mode doesn't work, you need to set SElinux Permissive. You can flash Permissiver module via Magisk Manager.
 
  ## Tested Versions
-* ANXCamera v190: Almost fully working. Bugs:
+* ANXCamera v190: Almost fully working. 
+
+<br> Bugs: <br>
+
 > AI (seems to work only with faces?) <br>
 Night mode <br>
 120fps slow motion <br>
