@@ -25,11 +25,11 @@ This app will help you to unlock new features and modes in ANXCamera.
 
  # Tested Codes
 
-* VLOG Mode <br>
+* VLOG mode <br>
 > Set ANX International **True** <br>
 > Set Vlog Mode **True** <br>
 > Set Widelens in Vlog **False** <br>
 
-* Long exposure Mode<br>
+* Long exposure mode<br>
 > Set c_28196_0x0005 **True** <br>
 **Note:** if you tap on "i" button the app crashes, so don't do it.
