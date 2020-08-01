@@ -15,9 +15,9 @@ In case Portrait Mode doesn't work, you need to set SElinux Permissive. You can 
 
 <br> **Bugs:** <br>
 
-> AI (seems to work only with faces?) <br>
-Night mode <br>
-120fps slow motion <br>
+> AI - seems to work only with faces <br>
+Night mode - doesn't load the full circle when you take the photo<br>
+120fps slow motion - broken on aosp <br>
 ----------------------------------
 * ANXCamera v179: Almost Fully working. 120fps slow motion, Docs Mode (?) and Age & Gender are broken.
 * ANXCamera v171: Almost Fully working. 120fps slow motion, Docs Mode (?), Age & Gender and Magic Mirror in Portrait Mode are broken.
