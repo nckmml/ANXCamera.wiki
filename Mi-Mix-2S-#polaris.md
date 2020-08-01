@@ -17,7 +17,7 @@
 * ANXCamera 164: Mostly working with ANXCustLibs. 120fps slow motion, custom watermark and RAW in pro mode broken.
 
  ## ANXCamera Pro
-Enable new experimental features! Play around with uninvestigated cheatcodes and discover stuff nobody even knew is there!
+This app will help you to unlock new features and modes in ANXCamera.
 
 * Please don't report bugs around experimental features that are not enabled by default.
 
