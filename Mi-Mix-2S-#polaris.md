@@ -73,7 +73,7 @@ This app will help you to unlock new features and modes in ANXCamera.
 > Set sensor_has_latency **True** <br>
 **Note:** to me seems to be a bit faster the switch from the features, but it may could be placebo.<br>
 
-* Timed burst shot<br>
+* Timer burst<br>
 > Set c_17042_0x0003 **True** <br>
 
 * VLOG mode <br>
