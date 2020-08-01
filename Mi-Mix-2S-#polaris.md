@@ -29,15 +29,15 @@ This app will help you to unlock new features and modes in ANXCamera.
 > Set ANX India **True** <br>
 > Set AI watermark **True** <br>
 
+* Best Portrait Size <br>
+> Set Best Portrait Size **True** <br>
+
 * Dynamic shots <br>
 > Set Dynamic shots **True** <br>
 
 * Documents Mode<br>
 > Set Documents Mode **True** <br>
 **Note:** B&W and Enhanced feature crashes, don't use it. <br>
-
-* Best Portrait Size <br>
-> Set Best Portrait Size **True** <br>
 
 * Kaleidoscope <br>
 > Set ANX India **True**<br>
