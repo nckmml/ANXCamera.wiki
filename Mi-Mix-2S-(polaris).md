@@ -1,3 +1,5 @@
+![](https://i.ibb.co/3fjDRJV/FAVPNG-xiaomi-mi-mix-2s-qualcomm-snapdragon-Wtksm1r-B.png)
+
 ## Compatible Rom
 * Should work with all AOSP 10 rom
 * May work on MIUI, but please don't report bugs if there's any 
