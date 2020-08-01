@@ -7,7 +7,7 @@
 * It's required ANXFramework v190 and ANXCustLibsQ v160. In case Portrait mode don't work, you need to set SElinux to Permissive.
 
 ## Versions
-* ANXCamera v190: Almost fully working. AI (seems to works only with faces?), night mode and 120fps slow motion are broken.
+* ANXCamera v190: Almost fully working. AI (seems to work only with faces?), night mode and 120fps slow motion are broken.
 ------------------------------------
 * ANXCamera v179: Almost Fully working. 120fps slow motion, Docs Mode (?) and Age & Gender are broken.
 * ANXCamera v171: Almost Fully working. 120fps slow motion, Docs Mode (?), Age & Gender and Magic Mirror in Portrait Mode are broken.
