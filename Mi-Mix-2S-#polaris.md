@@ -41,6 +41,9 @@ This app will help you to unlock new features and modes in ANXCamera.
 * MiMovie <br>
 > Set MiMovie **True** <br>
 
+* Portrait Lightning <br>
+> Set Portrait Lightning **True** <br>
+
 * Pro>Video ISO6400<br>
 > Set Pro>Video ISO6400 **True** <br>
 
