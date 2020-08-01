@@ -1,5 +1,5 @@
 ## Compatible Roms
-* All AOSP 10 Roms
+* Should work on all AOSP 10 Roms
 * May work on MIUI, but please don't report bugs if there's any 
 
 ## Recommended Addons
