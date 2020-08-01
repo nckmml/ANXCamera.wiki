@@ -51,6 +51,7 @@ This app will help you to unlock new features and modes in ANXCamera.
 
 * Pic Flaw Tips<br>
 > Set Pic Flaw Tips **True** <br>
+> Set Orientation Notify **True** <br>
 
 * Portrait Lightning Back <br>
 > Set Portrait Lightning Back **True** <br>
