@@ -42,3 +42,6 @@ This app will help you to unlock new features and modes in ANXCamera.
 
 * Pro>Video ISO6400<br>
 > Set Pro>Video ISO6400 **True** <br>
+
+* RAW<br>
+> Set RAW **True** <br>
