@@ -10,7 +10,7 @@
 
  ## Tested Versions
 * ANXCamera v190: Almost fully working. AI (seems to work only with faces?), night mode and 120fps slow motion are broken.
-------------------------------------
+----------------------------------
 * ANXCamera v179: Almost Fully working. 120fps slow motion, Docs Mode (?) and Age & Gender are broken.
 * ANXCamera v171: Almost Fully working. 120fps slow motion, Docs Mode (?), Age & Gender and Magic Mirror in Portrait Mode are broken.
 * ANXCamera 157: Almost Fully working with ANXCustLibs. Custom watermark broken.
