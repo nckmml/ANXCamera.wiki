@@ -1,6 +1,7 @@
 ## Compatible Roms
-* Should work on all AOSP 10 Roms
+* Should work with all AOSP 10 Roms
 * May work on MIUI, but please don't report bugs if there's any 
+* ANXCamera V180 is the last build for pie
 
 ## Recommended Addons
 * It's required ANXFramework v190 and ANXCustLibsQ v160. In case Portrait mode don't work, you need to set SElinux to Permissive.
