@@ -46,5 +46,5 @@ This app will help you to unlock new features and modes in ANXCamera.
 * RAW<br>
 > Set RAW **True** <br>
 
-* Real time filter<br>
-> Set Real time filter **True** <br>
+* RealTime Filters<br>
+> Set RealTime Filters **True** <br>
