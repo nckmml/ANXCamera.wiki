@@ -23,6 +23,8 @@ This app will help you to unlock new features and modes in ANXCamera.
 
 > [Google Play Store link](https://play.google.com/store/apps/details?id=com.aeonax.camerapro)
 
+ # Tested Codes
+
 * VLOG Mode<br>
 > Set ANX International **True**<br>
 > Set Vlog Mode **True**<br>
