@@ -36,3 +36,6 @@ This app will help you to unlock new features and modes in ANXCamera.
 
 * Best Portrait Size <br>
 > Set Best Portrait Size **True** <br>
+
+* MAX DURATION 4K<br>
+> Set MAX DURATION 4K **True** <br>
