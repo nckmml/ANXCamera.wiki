@@ -32,3 +32,4 @@ This app will help you to unlock new features and modes in ANXCamera.
 
 * Long exposure Mode<br>
 > Set c_28196_0x0005 **True** <br>
+**Note:** if you tap on "i" button the app crashes, so don't do it.
