@@ -22,3 +22,8 @@ Enable new experimental features! Play around with uninvestigated cheatcodes and
 * Please don't report bugs around experimental features that are not enabled by default.
 
 [Google Play Store link](https://play.google.com/store/apps/details?id=com.aeonax.camerapro)
+
+* VLOG
+Set ANX International **True**
+Set Vlog Mode **True**
+Set Widelens in Vlog **False**
