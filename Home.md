@@ -12,7 +12,7 @@ by [AEonAX](https://github.com/XEonAX)
 Supports:
 * [beryllium](https://github.com/nckmml/ANXCamera/wiki/Poco-F1-(beryllium))
 * [dipper](https://github.com/nckmml/ANXCamera/wiki/Mi-8-(dipper))
-* [polaris](https://github.com/nckmml/ANXCamera/wiki/Mi-Mix-2S-(polaris))
+* [polaris](https://github.com/nckmml/ANXCamera/wiki/Mi-Mix-2S-%23polaris)
 * perseus
 * [cepheus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-(cepheus))
 * [lavender](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-7-(lavender))
