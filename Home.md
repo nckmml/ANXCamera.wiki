@@ -10,7 +10,7 @@ by [AEonAX](https://github.com/XEonAX)
 
 ## Supported devices
 Supports:
-* [beryllium](https://github.com/nckmml/ANXCamera/wiki/Poco-F1-(beryllium))
+* [beryllium](https://github.com/nckmml/ANXCamera/wiki/Poco-F1-%23beryllium)
 * [dipper](https://github.com/nckmml/ANXCamera/wiki/Mi-8-(dipper))
 * [polaris](https://github.com/nckmml/ANXCamera/wiki/Mi-Mix-2S-%23polaris)
 * perseus
