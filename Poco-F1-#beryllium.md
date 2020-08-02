@@ -1,4 +1,4 @@
-![**Poco F1 #beryllium**]()
+![**Poco F1 #beryllium**](https://i.ibb.co/Wc8ZJc3/pngkey-com-lara-croft-png-1624910.png)
 
  ## Compatible Roms
 * Should work with all AOSP 10 rom
