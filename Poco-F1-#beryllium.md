@@ -42,7 +42,7 @@ This app will help you to unlock new features and modes in ANXCamera.
 > Set Best Portrait Size **True** <br>
 
 * Custom Watermark
-> Set Custom Watermark **True** <br>
+> Set Custom Water Mark 2 **True** <br>
 
 * Documents Mode<br>
 > Set Documents Mode **True** <br>
