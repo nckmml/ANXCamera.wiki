@@ -10,6 +10,8 @@
 * ANXCustLibsQ v160 <br>
 In case Portrait Mode doesn't work, you need to set SElinux Permissive. Flash Permissiver module via Magisk Manager.
 ----------------------------------
+ANXCamera v180 and v185 requires only the following add-on
+* ANXCustLibs v160
 
 > <br> You can find the add-ons [here](https://camera.aeonax.com/#postdownloads).
 
@@ -23,10 +25,6 @@ In case Portrait Mode doesn't work, you need to set SElinux Permissive. Flash Pe
 Night mode - shot a normal photo<br>
 120fps slow motion - broken with AOSP rom <br>
 ----------------------------------
-* ANXCamera v179: Almost Fully working. 120fps slow motion, Docs Mode (?) and Age & Gender are broken.
-* ANXCamera v171: Almost Fully working. 120fps slow motion, Docs Mode (?), Age & Gender and Magic Mirror in Portrait Mode are broken.
-* ANXCamera 157: Almost Fully working with ANXCustLibs. Custom watermark broken.
-* ANXCamera 164: Mostly working with ANXCustLibs. 120fps slow motion, custom watermark and RAW in pro mode broken.
 
 > <br> You can find ANXCamera [here](https://camera.aeonax.com/#predownloads).
 
