@@ -13,6 +13,7 @@ In case Portrait Mode doesn't work, you need to set SElinux Permissive. Flash Pe
 > <br> You can find the add-ons [here](https://camera.aeonax.com/#postdownloads).
 
  ## Tested Versions
+* Tested with Evolution X ROM.
 * ANXCamera v190: Almost fully working. 
 
 <br> **Bugs:** <br>
