@@ -9,7 +9,10 @@
 
 * ANXFramework v190 <br>
 * 48MPFIXQ v181 by Noid<br>
-In case Portrait Mode doesn't work, you need to set SElinux Permissive. Flash Permissiver module via Magisk Manager.
+**Note:** In case Portrait Mode doesn't work, you need to set SElinux Permissive. Flash Permissiver module via Magisk Manager.
+----------------------------------
+**Note:** ANXCamera v180 and v185 requires only the following add-on
+* 48MPFIXQ v181 by Noid
 
 > <br> You can find the add-ons [here](https://camera.aeonax.com/#postdownloads).
 
@@ -23,10 +26,7 @@ In case Portrait Mode doesn't work, you need to set SElinux Permissive. Flash Pe
 Night mode - shot a normal photo<br>
 120fps slow motion - broken with AOSP rom <br>
 ----------------------------------
-* 165 Watermark options may not work
-* 163 works without scaling issues
-* 160 works without scaling issues
-* 158 is mostly working
+**Note:** We can't keep updated the bug list for old ANXCamera builds because new rom/kernel updates may broke some features, so it doesn't really help anyone keeping outdated info.
 
 > <br> You can find ANXCamera [here](https://camera.aeonax.com/#predownloads).
 
