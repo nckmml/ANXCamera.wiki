@@ -25,6 +25,8 @@ ANXCamera v180 and v185 requires only the following add-on
 Night mode - shot a normal photo<br>
 120fps slow motion - broken with AOSP rom <br>
 ----------------------------------
+* ANXCamera v180:
+* ANXCamera v185:
 
 > <br> You can find ANXCamera [here](https://camera.aeonax.com/#predownloads).
 
