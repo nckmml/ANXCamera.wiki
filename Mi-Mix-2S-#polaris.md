@@ -9,6 +9,7 @@
 * ANXFramework v190 <br>
 * ANXCustLibsQ v160 <br>
 In case Portrait Mode doesn't work, you need to set SElinux Permissive. Flash Permissiver module via Magisk Manager.
+----------------------------------
 
 > <br> You can find the add-ons [here](https://camera.aeonax.com/#postdownloads).
 
