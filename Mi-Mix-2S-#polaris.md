@@ -24,6 +24,8 @@ ANXCamera v180 and v185 requires only the following add-on
 > AI - seems to work only with faces <br>
 Night mode - shot a normal photo<br>
 120fps slow motion - broken with AOSP rom <br>
+----------------------------------
+We can't keep updated the bug list for old ANXCamera builds because new rom/kernel updates may broke some features, so it doesn't really help anyone keeping outdated info.
 
 > <br> You can find ANXCamera [here](https://camera.aeonax.com/#predownloads).
 
