@@ -14,7 +14,7 @@ In case Portrait Mode doesn't work, you need to set SElinux Permissive. Flash Pe
 
  ## Tested Versions
 * ANXCamera v190: Almost fully working. 
-* Tested with Evolution X ROM.
+* Tested by [@IAmWolf94](https://t.me/IAmWolf94) with Evolution X ROM.
 
 <br> **Bugs:** <br>
 
