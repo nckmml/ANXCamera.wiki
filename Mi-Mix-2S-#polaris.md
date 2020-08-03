@@ -8,7 +8,7 @@
  ## Recommended Add-ons
 * ANXFramework v190 <br>
 * ANXCustLibsQ v160 <br>
-In case Portrait Mode doesn't work, you need to set SElinux Permissive. Flash Permissiver module via Magisk Manager.
+**Note:** In case Portrait Mode doesn't work, you need to set SElinux Permissive. Flash Permissiver module via Magisk Manager.
 ----------------------------------
 ANXCamera v180 and v185 requires only the following add-on
 * ANXCustLibs v160
@@ -25,7 +25,7 @@ ANXCamera v180 and v185 requires only the following add-on
 Night mode - shot a normal photo<br>
 120fps slow motion - broken with AOSP rom <br>
 ----------------------------------
-We can't keep updated the bug list for old ANXCamera builds because new rom/kernel updates may broke some features, so it doesn't really help anyone keeping outdated info.
+**Note:** We can't keep updated the bug list for old ANXCamera builds because new rom/kernel updates may broke some features, so it doesn't really help anyone keeping outdated info.
 
 > <br> You can find ANXCamera [here](https://camera.aeonax.com/#predownloads).
 
