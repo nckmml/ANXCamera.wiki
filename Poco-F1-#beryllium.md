@@ -15,6 +15,7 @@ In case Portrait Mode doesn't work, you need to set SElinux Permissive. Flash Pe
 
  ## Tested Versions
 * ANXCamera v190: Almost fully working. 
+* Tested with Bootleggers ROM.
 
 <br> **Bugs:** <br>
 
