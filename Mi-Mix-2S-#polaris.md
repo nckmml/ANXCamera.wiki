@@ -76,6 +76,8 @@ This app will help you to unlock new features and modes in ANXCamera.
 
 * Portrait Lightning Back <br>
 > Set Portrait Lightning Back **True** <br>
+> Set ANX India **True**<br>
+> Set Holi Hai **True** <br>
 
 * Pro>Video ISO6400<br>
 > Set Pro>Video ISO6400 **True** <br>
