@@ -45,6 +45,9 @@ This app will help you to unlock new features and modes in ANXCamera.
 > Set Documents Mode **True** <br>
 **Note:** B&W and Enhanced feature crashes, don't use it. <br>
 
+* Dual Video <br>
+> Set Dual Video **True** <br>
+
 * Dynamic shots <br>
 > Set Dynamic shots **True** <br>
 
