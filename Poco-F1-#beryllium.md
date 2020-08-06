@@ -47,6 +47,10 @@ This app will help you to unlock new features and modes in ANXCamera.
 
 * Documents Mode<br>
 > Set Documents Mode **True** <br>
+> Set ID Card **True** <br>
+
+* Dual Video <br>
+> Set Dual Video **True** <br>
 
 * Dynamic shots <br>
 > Set Dynamic shots **True** <br>
@@ -67,6 +71,7 @@ This app will help you to unlock new features and modes in ANXCamera.
 
 * Pic Flaw Tips<br>
 > Set Pic Flaw Tips **True** <br>
+> Set Dirty Lens **True** <br>
 > Set Orientation Notify **True** <br>
 
 * Portrait Lightning Back <br>
