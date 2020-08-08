@@ -17,7 +17,7 @@
 
  ## Tested Versions
 * ANXCamera v190: Almost fully working. 
-* Tested by [@TechExpert20](https://t.me/@TechExpert20) with Pixel Experience ROM.
+* Tested by [@TechExpert20](https://t.me/TechExpert20) with Pixel Experience ROM.
 
 <br> **Bugs:** <br>
 > Night mode seems not to work <br>
