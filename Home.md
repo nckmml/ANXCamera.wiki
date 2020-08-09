@@ -9,27 +9,25 @@ by [AEonAX](https://github.com/XEonAX)
 * **How do I make it work on OxygenOS?** - [Click here](https://github.com/nckmml/ANXCamera/wiki/OxygenOS) for more info about OxygenOS support.
 
 ## Supported devices
-Supports:
+Updated wiki's
 * [beryllium](https://github.com/nckmml/ANXCamera/wiki/Poco-F1-%23beryllium)
-* [dipper](https://github.com/nckmml/ANXCamera/wiki/Mi-8-(dipper))
 * [polaris](https://github.com/nckmml/ANXCamera/wiki/Mi-Mix-2S-%23polaris)
-* perseus
+* [onc/onclite](https://github.com/nckmml/ANXCamera/wiki/Redmi-7-%23onc-%23onclite)
+
+Outdated wiki's
 * [cepheus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-(cepheus))
-* [lavender](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-7-(lavender))
-* [violet](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-7-Pro-(violet))
-* [whyred](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-5-(whyred))
-* equuleus
-* [raphael](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-Pro-&-Mi-9T-Pro-(raphael))
-* platina
-* tulip
-* gemini
-* [grus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-SE-(grus))
-* [sirius](https://github.com/nckmml/ANXCamera/wiki/Mi-8-SE-(Sirius))
 * [davinci](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-&-Mi-9T-(davinci))
-* pyxis
-* laurus
+* [dipper](https://github.com/nckmml/ANXCamera/wiki/Mi-8-(dipper))
+* [grus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-SE-(grus))
 * [laurel_sprout](https://github.com/nckmml/ANXCamera/wiki/Mi-A3-(laurel_sprout))
+* [lavender](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-7-(lavender))
+* [raphael](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-Pro-&-Mi-9T-Pro-(raphael))
+* [sirius](https://github.com/nckmml/ANXCamera/wiki/Mi-8-SE-(Sirius))
+* [violet](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-7-Pro-(violet))
+
+No longer supported devices
+* [whyred](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-5-(whyred))
 
 Pending Test:
 
-cactus cereus lotus nitrogen onc riva rosy tiare ursa chiron jason mido sagit sakura vince wayne tissot gingko begonia jasmine_sprout daisy_sprout ysl
+andromeda angelica apollo atom banana begonia bomb cannon cas cepheus cezanne cmi crux curtana dandelion davinci dipper draco equuleus excalibur galahad gauguin ginkgo gram grus hercules karna lancelot laurel_sprout laurus lavender lmi merlin monet olive perseus phoenix picasso pine pyxis raphael shiva sirius toco tucana umi ursa vangogh vela violet willow
