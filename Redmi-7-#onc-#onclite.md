@@ -4,13 +4,14 @@
 * Should work with all AOSP 10 rom
 * May work with MIUI, but please don't report bugs if there's any 
 * V180 is the last build for Android Pie
+* Bug and working features may be vary from different rom/kernel
 
  ## Recommended Add-ons
 
 * ANXFramework v190 <br>
 * 48MPFIXQ v181 by Noid <br>
 ----------------------------------
-**Note:** ANXCamera v180 and v184 requires only the following add-on
+**Note:** ANXCamera v180 requires only the following add-on
 * 48MPFIXQ v181 by Noid
 
 > <br> You can find the add-ons [here](https://camera.aeonax.com/#postdownloads).
