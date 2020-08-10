@@ -284,3 +284,28 @@ Create "/sdcard/.anxnolib" file to prevent PocoLibs installation <br>
 * Upstream fixes thanks to @Luffitys <br>
 * Included whyred support <br>
 
+## v98 - OOS P:
+* -
+
+## v97 - AOSP P:
+* Studio Lighting <br>
+
+## v96 - AOSP P:
+* Font copy out <br>
+
+## v95 - AOSP P:
+* Experimental Build for Dipper/Polaris/Perseus <br>
+* Include fonts <br>
+* StockLib Mod <br>
+
+## v94 - AOSP P:
+* Nuke write_media_storage permission to avoid bootloop on ROM OTA Update <br>
+
+## v93 - OOS P:
+* Fix OOS build <br>
+
+## v92 - OOS P:
+* Disable stock camera <br>
+
+## v91 - OOS P:
+* - <br>
