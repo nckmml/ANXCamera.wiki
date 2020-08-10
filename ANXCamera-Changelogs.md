@@ -187,7 +187,7 @@
 * Added few missing libs thanks to @Luffitys <br>
 
 ## v131 - OOS P:
-* -
+*
 
 ## v130 - AOSP P:
 * WideSelfie/SelfiePanorama for all <br>
@@ -218,7 +218,7 @@
 * UI Icons issue fixed <br>
 
 ## v124 - OOS P
-* -
+*
 
 ## v123 - AOSP P
 * 18x9, ro.miui.notch=1 <br>
@@ -259,7 +259,7 @@ Create "/sdcard/.anxnolib" file to prevent PocoLibs installation <br>
 * Preferences from darkside <br>
 
 ## v112 - OOS P:
-* -
+*
 
 ## v111 - AOSP P:
 * persist.vendor.camera.enableAdvanceFeatures=0x3ff thanks to @mariuszpurwin 
@@ -270,7 +270,7 @@ Create "/sdcard/.anxnolib" file to prevent PocoLibs installation <br>
 * Better perseus support <br>
 
 ## v106 - OOS P:
-* -
+*
 
 ## v104 - AOSP P:
 * Fixed selfie portrait <br>
@@ -285,7 +285,7 @@ Create "/sdcard/.anxnolib" file to prevent PocoLibs installation <br>
 * Included whyred support <br>
 
 ## v98 - OOS P:
-* -
+*
 
 ## v97 - AOSP P:
 * Studio Lighting <br>
@@ -308,7 +308,7 @@ Create "/sdcard/.anxnolib" file to prevent PocoLibs installation <br>
 * Disable stock camera <br>
 
 ## v91 - OOS P:
-* -
+*
 
 ## v90 - AOSP P:
 * Unity build <br>
