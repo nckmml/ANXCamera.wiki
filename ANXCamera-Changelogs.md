@@ -68,11 +68,11 @@
 * Faster experimentation for features <br>
 * Ping us here to know more about this experiments <br>
 
-## v172: AOSP
+## v172: AOSP P and 10:
 * Reverted MIUI breaking change <br>
 * New Big Pixxel Mode <br>
 
-## v171: AOSP
+## v171: AOSP P and 10:
 * Enabled SuperEIS for davinci, davinciin, raphael, raphaelin, cepheus and ginkgo <br>
 * Enabled document mode for cepheus, davinci, davinciin, dipper, ginkgo, polaris, raphael, raphaelin and violet <br>
 * Fixed kaleidoscope for non-india devices
@@ -84,14 +84,14 @@
 * Fixed Preferences <br>
 * ANXMimoji module no longer needed, so uninstall it <br>
 
-## v170: AOSP
+## v170: AOSP P and 10:
 * Customizable Watermarks for few devices <br>
 * Fixed F-Stop Slider in PRO Mode <br>
 * Attempted Fix for Mimoji <br>
 * Now uses ro.product.vendor.device instead of ro.product.device <br>
 * Enabled VLOG and kaleidoscope for more devices <br>
 
-## v169: AOSP
+## v169: AOSP P and 10:
 * New Icon thanks to @rshbfn <br>
 * Port based on miui_PHOENIXININGlobal_V11.0.4.0.QGHINXM_fad80cd58f_10.0 <br>
 * Filters fixed <br>
@@ -101,77 +101,77 @@
 * Add kaleidoscope <br>
 * Added VLOG mode <br>
 
-## v166: AOSP
+## v166: AOSP P and 10:
 * Add Willow support <br>
 * Add back Tucana support <br>
 
-## v165: AOSP
+## v165: AOSP P and 10:
 * Fixed Ginkgo <br>
 * Removed TikTok from gingko <br>
 
-## v164: AOSP
+## v164: AOSP P and 10:
 * Based on old raphael 9.9.6 base <br>
 * Not experimental <br>
 * Fix front portrait for poco, mi8 and mix 2s <br>
 * Fix Watermark for andromeda, ginkgo and begonia <br>
 **Note:** ANXVendorLibs Might not be required <br>
 
-## v163: AOSP
+## v163: AOSP P and 10:
 * Magic for poco, mi9/T, k20/p, mi8 and mix 2s <br>
 * Fix watermark for andromeda, ginkgo and begonia <br>
 * Don't Forget to Flash ANXVendorLibs <br>
 
-## v160: AOSP
+## v160: AOSP P and 10:
 * Re-Ported from Tucana <br>
 * Add VLOG, SuperEIS, SuperNight, GoogleLens and more <br>
 
-## v158: AOSP
+## v158: AOSP P and 10:
 * Add Andromeda <br>
 * Enable Focus Peaking for Violet <br>
 * ANXBattle-ized <br>
 
-## v156: AOSP
+## v156: AOSP P and 10:
 * Updated Device Features XML <br>
 * International  watermarks for Davinci and Raphael thanks to @nckmml <br>
 * Fix Violet thanks to @dyneteve <br>
 * Added Ginkgo, Begonia and Begoniain <br>
 * Added Daisy_Sprout and Jasmine_Sprout support <br>
 
-## v152 :AOSP
-* Fixed Manifest for Q <br>
+## v152: AOSP P and 10:
+* Fixed Manifest for 10 <br>
 * Added Back Bootlooping Permissions <br>
 
-## v151: AOSP
-* Add Q Support (Use Document Mode) <br>
+## v151: AOSP P and 10:
+* Add 10 Support (Use Document Mode) <br>
 * Revert V29Utils <br>
 * Add support for YSL <br>
 * Kill ParallelProcess Support <br>
 * No PocoLibs By Default <br>
 
-## v148: AOSP
+## v148: AOSP P:
 * Remove Studio Lighting for Lavender <br>
 * Add 240fps to Violet, Lavender and Whyred <br>
 
-## v146: AOSP
+## v146: AOSP P:
 * Removed TikTok infection from ShortVideo <br>
 * Fix WideSelfie <br>
 * Disabled ParallelProcessing <br>
 * Fixed watermark implementation <br>
 
-## v145: AOSP
+## v145: AOSP P:
 * Add tissot support <br>
 * Fixed panorama crash <br>
 
-## v141: AOSP
-* Rebase MiuiCamera from MIUI Q on Raphael 9.9.3 <br>
+## v141: AOSP P:
+* Rebase MiuiCamera from MIUI 10 on Raphael 9.9.3 <br>
 * Add RAW support <br>
 * Mimoji is now a separate add-on #fix_mimoji <br>
 * Portrait fixed for cepheus, raphael, davinci, violet and maybe lavender. Use #fix_custlibs <br>
 
-## v140: ANXCamera4OOS
+## v140: ANXCamera4OOS P:
 * Upstream up to V139 <br>
 
-## v139: AOSP
+## v139: AOSP P:
 * 960FPS for everyone <br>
 * Fix wideselfie for ugly people <br>
 * Add cactus, cereus, laurel_sprout, lotus, nitrogen, onc, riva, rosy, tiare and ursa <br>
