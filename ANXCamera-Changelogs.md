@@ -269,6 +269,11 @@ Create "/sdcard/.anxnolib" file to prevent PocoLibs installation <br>
 * -
 
 ## v104 - AOSP P:
-* Fixed selfie portrait
+* Fixed selfie portrait <br>
 
 ## v101 - AOSP P:
+
+## v100 - AOSP P:
+* Updated to 9 5 17 <br>
+* Upstream fixes thanks to @Luffitys <br>
+* Included whyred support <br>
