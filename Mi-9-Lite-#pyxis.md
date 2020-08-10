@@ -1,1 +1,1 @@
-[Mi 9 Lite #pyxis](https://i.ibb.co/KFQPWH1/cc9White.png)
+![Mi 9 Lite #pyxis](https://i.ibb.co/KFQPWH1/cc9White.png)
