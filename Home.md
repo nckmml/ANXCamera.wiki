@@ -12,7 +12,7 @@ by [AEonAX](https://github.com/XEonAX)
 
 ## Supported devices
 Updated wiki's
-* [cepheus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-(cepheus))
+* [cepheus](https://github.com/nckmml/ANXCamera/wiki/Mi9-%23cepheus)
 * [beryllium](https://github.com/nckmml/ANXCamera/wiki/Poco-F1-%23beryllium)
 * [polaris](https://github.com/nckmml/ANXCamera/wiki/Mi-Mix-2S-%23polaris)
 * [onc/onclite](https://github.com/nckmml/ANXCamera/wiki/Redmi-7-%23onc-%23onclite)
