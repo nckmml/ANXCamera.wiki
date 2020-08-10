@@ -53,7 +53,6 @@ This app will help you to unlock new features and modes in ANXCamera.
  # Tested Codes
 * Hand Gestures <br>
 > Set Hand Gestures **False** <br>
-**Note:** This fix front camera crash
 * Portrait Lighting Front/Crash <br>
 > Set Portrait Lighting Front/Crash **False** <br>
 **Note:** This fix front camera crash
