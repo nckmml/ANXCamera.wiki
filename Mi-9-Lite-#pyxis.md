@@ -55,6 +55,6 @@ This app will help you to unlock new features and modes in ANXCamera.
 > Set Hand Gestures **False** <br>
 * Portrait Lighting Front/Crash <br>
 > Set Portrait Lighting Front/Crash **False** <br>
-<br> **Note:** This fix front camera crash
+**Note:** This fix front camera crash
 * RAW <br>
 > Set RAW **True** <br>
