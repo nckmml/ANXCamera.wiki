@@ -28,7 +28,7 @@ https://github.com/ivecera/anx_pyxis_fix/blob/master/README.md
 
 <br> **Bugs:** <br>
 * Zoom will not make any effect on normal "Photo" mode. Video and Pro mode can succesfuly take photos with zoom
-* Front Camera will make the app crash (fix: make c_0x14 FALSE (hand gestures))
+* Front Camera will make the app crash
 * 120 FPS Slow-mo dosen't works
 * MiMoji dosen't works (MiMoji 1 crashes app, MiMoji 2 only freezes app)
 * HDR dosen't seems to work (no side effects, only photos are darker)
@@ -51,4 +51,6 @@ This app will help you to unlock new features and modes in ANXCamera.
 > [Google Play Store link](https://play.google.com/store/apps/details?id=com.aeonax.camerapro)
 
  # Tested Codes
-*
+* Hand Gestures <br>
+> Set Hand Gestures **True** <br>
+**Note:** This fix front camera crash
