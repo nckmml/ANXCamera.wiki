@@ -259,7 +259,7 @@ Create "/sdcard/.anxnolib" file to prevent PocoLibs installation <br>
 * Preferences from darkside <br>
 
 ## v112 - OOS P:
-* - <br>
+* -
 
 ## v111 - AOSP P:
 * persist.vendor.camera.enableAdvanceFeatures=0x3ff thanks to @mariuszpurwin 
@@ -270,7 +270,7 @@ Create "/sdcard/.anxnolib" file to prevent PocoLibs installation <br>
 * Better perseus support <br>
 
 ## v106 - OOS P:
-* - <br>
+* -
 
 ## v104 - AOSP P:
 * Fixed selfie portrait <br>
