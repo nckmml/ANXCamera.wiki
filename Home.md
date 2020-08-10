@@ -14,8 +14,9 @@ by [AEonAX](https://github.com/XEonAX)
 Updated wiki's
 * [cepheus](https://github.com/nckmml/ANXCamera/wiki/Mi9-%23cepheus)
 * [beryllium](https://github.com/nckmml/ANXCamera/wiki/Poco-F1-%23beryllium)
-* [polaris](https://github.com/nckmml/ANXCamera/wiki/Mi-Mix-2S-%23polaris)
 * [onc/onclite](https://github.com/nckmml/ANXCamera/wiki/Redmi-7-%23onc-%23onclite)
+* [polaris](https://github.com/nckmml/ANXCamera/wiki/Mi-Mix-2S-%23polaris)
+* [pyxis](https://github.com/nckmml/ANXCamera/wiki/Mi9-Lite-%23pyxis)
 
 Outdated wiki's
 * [davinci](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-&-Mi-9T-(davinci))
