@@ -1,7 +1,7 @@
 ![**Mi Mix 2S #polaris**](https://i.ibb.co/3fjDRJV/FAVPNG-xiaomi-mi-mix-2s-qualcomm-snapdragon-Wtksm1r-B.png)
 
  ## Compatible Roms
-* Should work with all AOSP 10 rom (except Pixel Experience Plus)
+* Should work with all AOSP 10 rom (except Pixel Experience, Pixel Experience Plus and ShapeShiftOS)
 * May work with MIUI, but please don't report bugs if there's any 
 * V180 is the last build for Android Pie
 * Bug and working features may be vary from different rom/kernel
