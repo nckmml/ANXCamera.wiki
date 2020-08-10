@@ -309,3 +309,15 @@ Create "/sdcard/.anxnolib" file to prevent PocoLibs installation <br>
 
 ## v91 - OOS P:
 * - <br>
+
+## v90 - AOSP P:
+* Unity build <br>
+
+## v88 - AOSP P:
+* 4K EIS for all <br>
+
+## v85 - AOSP P:
+* Add missing classes detected on polaris <br>
+
+## v83 - AOSP P:
+* First build <br>
