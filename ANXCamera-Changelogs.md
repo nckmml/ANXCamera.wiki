@@ -1,200 +1,192 @@
 ## v190 Q:
-Complete Re-port from Poco F2 Pro 20.7.2, introducing new long exposure feature as recently featured on [xda-developers](https://www.xda-developers.com/xiaomi-testing-google-camera-astrophotography-mode-miui-12-camera/), introducing ANXFrameworks which should be installed along ANXCamera
+* Complete Re-port from Poco F2 Pro 20.7.2 <br>
+* Introducing new long exposure feature as recently featured on [xda-developers](https://www.xda-developers.com/xiaomi-testing-google-camera-astrophotography-mode-miui-12-camera/) <br>
+* Introducing ANXFrameworks which should be installed along ANXCamera <br>
 
 ## v185 Q:
-Add joyeuse and excalibur, add RMX1971, RMX1992L1, add riru storage isolation module support, add missing raphelin and davincin to no-notch models, disable Tiktok Stickers for all devices, avoid crashing of short video mode, add Curtana
+* Add joyeuse, excalibur, RMX1971 and RMX1992L1 support <br>
+* Add riru storage isolation module support <br>
+* Add missing raphelin and davincin to no-notch models <br>
+* Disable Tiktok Stickers for all devices (avoid crashing of short video mode) <br>
+* Add Curtana support <br>
 
 ## v184 Q:
-Fix bootloop coz of missing priv app permissions of ANXExtraPhoto thanks to @rcstar6696
+* Fix bootloop coz of missing priv-app permissions of ANXExtraPhoto. Thanks to @rcstar6696 <br>
 
 ## v183 Q:
-Fixed missing features files thanks to @sarveshrulz, Fixed Document Mode and IDCard Scanner, Added RealmeXT RMX1921 thanks to @officialpro
-**Note:** Bug reports for Realme won't be entertained in this group
+* Fixed missing features files thanks to @sarveshrulz <br>
+* Fixed Document Mode and IDCard Scanner <br>
+* Added RealmeXT RMX1921 support thanks to @officialpro <br>
+**Note:** Bug reports for Realme won't be entertained in this group <br>
 
 ## v182 AOSP Q:
-HEIF Disabled by default, anx_india and anx_china cheats added to support region specific features
+* HEIF Disabled by default <br>
+* Added ANX India and ANX China cheatcodes <br>
+* Added support to region specific features <br>
 
 ## v181 AOSP Q:
-Based on Mi 10 Pro, First Miui 12 Camera Build
+* Based on Mi 10 Pro <br>
+* First Miui 12 Camera Build <br>
 
 ## v180 AOSP P and Q:
-Decoupled Android One Cheat,
-Added anx_glo and anx_intl cheat,
-Try to fix last mode launch from Lock Screen,
-Added 32Bit Libs, Pine Support, Updated Whyred Support
-Use along with ANXCamera Pro v88, **Final P Build**
+* Decoupled Android One cheatcodes
+* Add ANX Global and ANX International cheatcodes <br>
+* Trying to fix last mode launch from Lock Screen <br>
+* Add 32Bit libs <br>
+* Add Pine Support <br>
+* Updated Whyred Support <br>
+* Use along with ANXCamera Pro v88+ <br>
+**Final P Build** <br>
 
 ## v179 AOSP P and Q:
-[Add 55 More Devices](https://t.me/ANXMiuiCameraChat/230939), Add device codename logging to firebase, Use ANXMODEL instead of Build.Model
+* [Add 55 More Devices](https://t.me/ANXMiuiCameraChat/230939) <br>
+* Add device codename logging to firebase <br>
+* Use ANXMODEL instead of Build.Model <br>
 
 ## v178 AOSP P and Q:
-Add Phoenix and Wayne Features, Add Firebase Analytics, Add Permissions Asker
+* Add Phoenix and Wayne Features <br>
+* Add Firebase Analytics <br>
+* Add Permissions Asker <br>
 
 ## v177 AOSP P and Q:
-Add Phoenix, Unlock Mimoji for Global Miui 
-Give Permissions Manually
+* Add Phoenix <br>
+* Unlock Mimoji for Global Miui <br>
+* Give Permissions Manually <br>
 
 ## v175 AOSP P and Q:
-CheatCodes Path Changed so as to not require root, User needs to give permission manually 
+* Cheatcodes Path changed so as to not require root <br>
+* User needs to give permission manually <br> 
 
 ## v174 AOSP P and Q:
-Fixed the 173 Bork, Notch Support
+* Fixed the v173 bork <br>
+* Add notch support <br>
 
 ## v173 AOSP P and Q:
-Added Pie Support, Added VLOG to Violet, Lavender, Improvements for YSL, Faster Experimentation for features, Ping us here to know more about this experiments
+* Added Pie Support <br>
+* Added VLOG to Violet and Lavender <br>
+* Improvements for YSL <br>
+* Faster experimentation for features <br>
+* Ping us here to know more about this experiments <br>
 
 ## v172: AOSP Q
-Reverted MIUI Breaking Change
-
-New Big Pixxel Mode
+* Reverted MIUI breaking change <br>
+* New Big Pixxel Mode <br>
 
 ## v171: AOSP Q
-Enabled SuperEIS for davinci, davinciin, raphael, raphaelin, cepheus, ginkgo
-
-Enabled document mode for cepheus, davinci, davinciin, dipper, ginkgo, polaris, raphael, raphaelin, violet
-
-Fixed kalaidoscope for non-india devices and enabled for violet, ginkgo
-
-Fixed custom watermark for dipper, polaris, violet and added new custom watermark files for raphael, raphelin, cepheus, ginkgo, violet
-
-Removed HandGessture, fixes poco frontmirror
-
-Fixed Preferences
-
-ANXMimoji No longer needed So uninstall it
+* Enabled SuperEIS for davinci, davinciin, raphael, raphaelin, cepheus and ginkgo <br>
+* Enabled document mode for cepheus, davinci, davinciin, dipper, ginkgo, polaris, raphael, raphaelin and violet <br>
+* Fixed kaleidoscope for non-india devices
+* Enabled kaleidoscope for violet and ginkgo <br>
+* Fixed custom watermark for dipper, polaris and violet <br>
+* Added new custom watermark files for raphael, raphelin, cepheus, ginkgo and violet <br>
+* Removed Hand Gestures <br>
+* Fixes frontmirror for poco <br>
+* Fixed Preferences <br>
+* ANXMimoji module no longer needed, so uninstall it <br>
 
 ## v170: AOSP Q
-Customizable Watermarks for few devices
-
-Fixed F-Stop Slider in PRO Mode
-
-Attempted Fix for Mimoji
-
-Now uses ro.product.vendor.device instead of ro.product.device
-
-Enabled VLOG and Kaleidoscope for more devices
+* Customizable Watermarks for few devices <br>
+* Fixed F-Stop Slider in PRO Mode <br>
+* Attempted Fix for Mimoji <br>
+* Now uses ro.product.vendor.device instead of ro.product.device <br>
+* Enabled VLOG and kaleidoscope for more devices <br>
 
 ## v169: AOSP Q
-New Icon thanks to @rshbfn
-
-Port based on miui_PHOENIXININGlobal_V11.0.4.0.QGHINXM_fad80cd58f_10.0
-
-Filters Fixed
-
-EV slider in PRO Mode
-
-Fixed Mimoji
-
-Added Docs Mode
-
-Added Kaleidoscope
-
-Added VLOG mode
-
+* New Icon thanks to @rshbfn <br>
+* Port based on miui_PHOENIXININGlobal_V11.0.4.0.QGHINXM_fad80cd58f_10.0 <br>
+* Filters fixed <br>
+* EV slider in PRO Mode <br>
+* Fixed Mimoji <br>
+* Add Document Mode <br>
+* Add kaleidoscope <br>
+* Added VLOG mode <br>
 
 ## v166: AOSP
-Add Willow support, Add back Tucana support
+* Add Willow support <br>
+* Add back Tucana support <br>
 
 ## v165: AOSP
-Fix Ginkgo, remove toktik from gingko
+* Fixed Ginkgo <br>
+* Removed TikTok from gingko <br>
 
 ## v164: AOSP
-Based on old raphael996 base, Not experimental
-
-Fixes Front Portrait for Poco, Mi8, Mix2s
-
-Fix Watermark for andromeda, ginkgo, begonia
-
-ANXVendorLibs Might not be required
+* Based on old raphael 9.9.6 base <br>
+* Not experimental <br>
+* Fix front portrait for poco, mi8 and mix 2s <br>
+* Fix Watermark for andromeda, ginkgo and begonia <br>
+**Note:** ANXVendorLibs Might not be required <br>
 
 ## v163: AOSP
-Magic for Poco, Mi9/T, K20/P, Mi8, Mix2s
-
-Fix Watermark for andromeda, ginkgo, begonia
-
-Don't Forget to Flash ANXVendorLibs
+* Magic for poco, mi9/T, k20/p, mi8 and mix 2s <br>
+* Fix watermark for andromeda, ginkgo and begonia <br>
+* Don't Forget to Flash ANXVendorLibs <br>
 
 ## v160: AOSP
-Re-Ported from Tucana, Added VLOG, SuperEIS, SuperNight, GoogleLens + More
+* Re-Ported from Tucana <br>
+* Add VLOG, SuperEIS, SuperNight, GoogleLens and more <br>
 
 ## v158: AOSP
-Add Andromeda, Enable Focus Peaking for Violet, ANXBattle-ized
+* Add Andromeda <br>
+* Enable Focus Peaking for Violet <br>
+* ANXBattle-ized <br>
 
 ## v156: AOSP
-Updated Device Features XML
-
-INTL Watermarks for Davinci and Raphael thanks to @nckmml 
-
-Fix Violet Thanks to @dyneteve
-
-Added Ginkgo, Begonia, Begoniain
-
-Added Daisy_Sprout and Jasmine_Sprout
+* Updated Device Features XML <br>
+* International  watermarks for Davinci and Raphael thanks to @nckmml <br>
+* Fix Violet thanks to @dyneteve <br>
+* Added Ginkgo, Begonia and Begoniain <br>
+* Added Daisy_Sprout and Jasmine_Sprout support <br>
 
 ## v152 :AOSP
-Fixed Manifest for Q, Added Back Bootlooping Permissions
+* Fixed Manifest for Q <br>
+* Added Back Bootlooping Permissions <br>
 
 ## v151: AOSP
-Add Q Support (Use DocumentMode)
-
-Revert V29Utils,
-
-Add support for YSL,
-
-Kill ParallelProcess Support
-
-No PocoLibs By Default
+* Add Q Support (Use Document Mode) <br>
+* Revert V29Utils <br>
+* Add support for YSL <br>
+* Kill ParallelProcess Support <br>
+* No PocoLibs By Default <br>
 
 ## v148: AOSP
-Remove Studio Lighting for Lavender
-
-Add 240fps to Violet, Lavender and Whyred
+* Remove Studio Lighting for Lavender <br>
+* Add 240fps to Violet, Lavender and Whyred <br>
 
 ## v146: AOSP
-Removed TikTok infection from ShortVideo, Fix WideSelfie.
-
-DIsabled ParallelProcessing, Fixed Watermark Implementation
+* Removed TikTok infection from ShortVideo <br>
+* Fix WideSelfie <br>
+* Disabled ParallelProcessing <br>
+* Fixed watermark implementation <br>
 
 ## v145: AOSP
-Add tissot, fix panorama crash
+* Add tissot support <br>
+* Fixed panorama crash <br>
 
 ## v141: AOSP
-Rebase on MiuiCamera from MIUI Q on Raphael 9.9.3
-
-Raw Support
-
-Mimoji now separate Addon #fix_mimoji
-
-Portrait Fixed for Cepheus, Raphael, DaVinci, Violet and Maybe Lavender. use #fix_custlibs 
+* Rebase MiuiCamera from MIUI Q on Raphael 9.9.3 <br>
+* Add RAW support <br>
+* Mimoji is now a separate add-on #fix_mimoji <br>
+* Portrait fixed for cepheus, raphael, davinci, violet and maybe lavender. Use #fix_custlibs <br>
 
 ## v140: ANXCamera4OOS
-Upstream upto V139
+* Upstream up to V139 <br>
 
 ## v139: AOSP
-960FPS for everyone
-
-Fix WideSelfie for Ugly People
-
-Add cactus cereus laurel_sprout lotus nitrogen onc riva rosy tiare ursa
-
-try chiron, jason, mido, sagit, sakura, vince and wayne
-
-Fixed Libs for davinci
-
-davincy hates pocolibs
-
-WideSelfie/SelfiePanorama for all, Disabled Debug mode
-
-Raphy hates pocolibs
-
-Please ensure Beauty mode is disabled when taking wideselfies
-
-Violet All Bugs Fixed by @Dyneteve, Mimoji Spam fixed
-
-Mimoji for all, Rabbit mimoji fixed, 
-
-Mimoji 😸 for 14 devices
-
-Add DaVinci, Pyxis and Laurus, Try to Fix settings crash
-
-Add Sirius support, First Build based on Cepheus
+* 960FPS for everyone <br>
+* Fix wideselfie for ugly people <br>
+* Add cactus, cereus, laurel_sprout, lotus, nitrogen, onc, riva, rosy, tiare and ursa <br>
+* Test chiron, jason, mido, sagit, sakura, vince and wayne <br>
+* Fixed libs for davinci (davinci hates pocolibs) <br>
+* WideSelfie/SelfiePanorama for all <br>
+* Disabled Debug mode <br>
+* Raphy hates pocolibs <br>
+* Please ensure Beauty mode is disabled when taking wideselfies <br>
+* All Bugs fixed for violet by @Dyneteve <br>
+* Mimoji spam fixed <br>
+* Mimoji for all <br>
+* Rabbit mimoji fixed <br>
+* Mimoji 😸 for 14 devices <br>
+* Add davinci, pyxis and laurus <br>
+* Attempt to fix settings crash <br>
+* Add sirius support <br>
+* First build based on Cepheus <br>
