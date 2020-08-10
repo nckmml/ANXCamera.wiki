@@ -68,7 +68,7 @@
 * Faster experimentation for features <br>
 * Ping us here to know more about this experiments <br>
 
-## v172 - AOSP P and 10:
+## v172 - AOSP 10:
 * Reverted MIUI breaking change <br>
 * New Big Pixxel Mode <br>
 
