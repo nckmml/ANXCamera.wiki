@@ -12,12 +12,12 @@ by [AEonAX](https://github.com/XEonAX)
 
 ## Supported devices
 Updated wiki's
+* [cepheus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-(cepheus))
 * [beryllium](https://github.com/nckmml/ANXCamera/wiki/Poco-F1-%23beryllium)
 * [polaris](https://github.com/nckmml/ANXCamera/wiki/Mi-Mix-2S-%23polaris)
 * [onc/onclite](https://github.com/nckmml/ANXCamera/wiki/Redmi-7-%23onc-%23onclite)
 
 Outdated wiki's
-* [cepheus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-(cepheus))
 * [davinci](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-&-Mi-9T-(davinci))
 * [dipper](https://github.com/nckmml/ANXCamera/wiki/Mi-8-(dipper))
 * [grus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-SE-(grus))
