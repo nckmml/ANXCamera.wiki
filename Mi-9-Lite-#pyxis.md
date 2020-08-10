@@ -17,7 +17,7 @@ https://github.com/ivecera/anx_pyxis_fix/blob/master/README.md
 
 **Note:** ANXCamera v180 and v185 requires the following add-on
 * 48MPFIXQ v181 by Noid
-* Unofficial fixes by @ivecera
+* Unofficial fixes by [ivecera](https://github.com/ivecera/):
 https://github.com/ivecera/anx_pyxis_fix/blob/master/README.md
 
 > <br> You can find the add-ons [here](https://camera.aeonax.com/#postdownloads).
