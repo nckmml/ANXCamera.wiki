@@ -308,7 +308,7 @@ Create "/sdcard/.anxnolib" file to prevent PocoLibs installation <br>
 * Disable stock camera <br>
 
 ## v91 - OOS P:
-* - <br>
+* -
 
 ## v90 - AOSP P:
 * Unity build <br>
