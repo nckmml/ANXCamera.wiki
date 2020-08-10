@@ -22,10 +22,10 @@
 
 <br> **Bugs:** <br>
 
-> 960fps slow motion doesn’t work
-> Mimoji crashes
-> VLOG mode records the first part and freezes
-> Short video crashes
+> 960fps slow motion doesn’t work <br>
+> Mimoji crashes <br>
+> VLOG mode records the first part and freezes <br>
+> Short video crashes <br>
 ----------------------------------
 **Note:** We can't keep updated the bug list for old ANXCamera builds because new rom/kernel updates may broke some features, so it doesn't really help anyone keeping outdated info.
 
