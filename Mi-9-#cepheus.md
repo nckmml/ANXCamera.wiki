@@ -1,4 +1,4 @@
-![Mi9 #cepheus](https://i.ibb.co/pvdm6bj/Mi-9-piano-black.png)
+![Mi 9 #cepheus](https://i.ibb.co/pvdm6bj/Mi-9-piano-black.png)
 
  ## Compatible Roms
 * Should work with all AOSP 10 rom (except Paranoid Android ROM)
