@@ -179,23 +179,96 @@
 * Add cactus cereus laurel_sprout lotus nitrogen onc riva rosy tiare and ursa <br>
 * Test chiron, jason, mido, sagit, sakura, vince and wayne <br>
 
+## v135 - AOSP:
+* Try chiron, jason, mido, sagit, sakura, vince and wayne
+
 ## v133 - AOSP P:
 * Fixed Libs for davinci (davinci hates pocolibs) <br>
 * Added few missing libs thanks to @Luffitys <br>
 
+## v131 - OOS P:
+* -
+
 ## v130 - AOSP P:
 * WideSelfie/SelfiePanorama for all <br>
-* Disabled Debug mode <br>
+* Disabled debug mode <br>
 * Raphy hates pocolibs <br>
-* Please ensure Beauty mode is disabled when taking wideselfies <br>
+* Please ensure beauty mode is disabled when taking wideselfies <br>
 
 ## v129 - AOSP P:
 * All Bugs fixed for violet by @Dyneteve <br>
 * Mimoji spam fixed <br>
+
+## v128 - AOSP P:
 * Mimoji for all <br>
 * Rabbit mimoji fixed <br>
+* Violet updates by @Dyneteve <br>
+
+## v127 - AOSP P:
 * Mimoji 😸 for 14 devices <br>
-* Add davinci, pyxis and laurus <br>
-* Attempt to fix settings crash <br>
+* 48MPFix for all 48MP devices thanks to @Dyneteve <br>
+
+## v126 - AOSP P:
+* Added davinci, pyxis and laurus <br>
+* Attempt to fix settings page crash <br>
+
+## v125 - AOSP P:
 * Add sirius support <br>
 * First build based on Cepheus <br>
+* UI Icons issue fixed <br>
+
+## v124 - OOS P
+* -
+
+## v123 - AOSP P
+* 18x9, ro.miui.notch=1 <br>
+* More bugs thanks to @Luffitys <br>
+
+## v120 - AOSP P:
+* Disable Parallel Processing (impacts cepheus, perseus and grus) <br>
+* Realtime Install Stats <br>
+
+## v119 - AOSP P:
+* Updated to 9.2.21 <br>
+* Enabled watermark editor <br>
+* New Icon <br>
+
+## v118 - AOSP P:
+* Grus support <br>
+* NoPocoLib Option:
+Create "/sdcard/.anxnolib" file to prevent PocoLibs installation <br>
+
+## v117 - AOSP P:
+* Whyred fix <br>
+
+## v116 - AOSP P:
+* Watermark disabled by default <br>
+* First build for Gemini and Tulip <br>
+* InApp advertisement <br>
+* WhyredyFix by @ehkagetgue <br>
+
+## v114 - AOSP P:
+* Torch fix by @Luffitys <br>
+* OTA bootloop fix again by @Dyneteve <br>
+* Violet Changes by @Dyneteve <br>
+* First Build for equuleus and raphael <br>
+* Preferences from Darkside <br>
+
+## v112 - OOS P:
+* -
+
+## v111 - AOSP P:
+* persist.vendor.camera.enableAdvanceFeatures=0x3ff thanks to @mariuszpurwin 
+* Improved cepheus and perseus support
+
+## v110 - AOSP P:
+* More cepheus lib <br>
+* Better perseus support <br>
+
+## v106 - OOS P:
+* -
+
+## v104 - AOSP P:
+* Fixed selfie portrait
+
+## v101 - AOSP P:
