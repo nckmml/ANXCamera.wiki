@@ -270,7 +270,7 @@ Create "/sdcard/.anxnolib" file to prevent PocoLibs installation <br>
 * Better perseus support <br>
 
 ## v106 - OOS P:
-* -
+* - <br>
 
 ## v104 - AOSP P:
 * Fixed selfie portrait <br>
