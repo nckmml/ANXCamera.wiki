@@ -24,7 +24,7 @@ https://github.com/ivecera/anx_pyxis_fix/blob/master/README.md
 
  ## Tested Versions
 * ANXCamera v190: Almost fully working. 
-* Tested by [@ffpp2003](https://t.me/@ffpp2003) with BlissROM 12.10 (08.09.20) and Firmware 20.08.06.
+* Tested by [@ffpp2003](https://t.me/ffpp2003) with BlissROM 12.10 (08.09.20) and Firmware 20.08.06.
 
 <br> **Bugs:** <br>
 * Zoom will not make any effect on normal "Photo" mode. Video and Pro mode can succesfuly take photos with zoom
