@@ -28,7 +28,7 @@ https://github.com/ivecera/anx_pyxis_fix/blob/master/README.md
 
 <br> **Bugs:** <br>
 * Zoom will not make any effect on normal "Photo" mode. Video and Pro mode can succesfuly take photos with zoom
-* Front Camera will make the app crash
+* Front Camera will make the app crash (take a look at tested codes for fix it)
 * 120 FPS Slow-mo dosen't works
 * MiMoji dosen't works (MiMoji 1 crashes app, MiMoji 2 only freezes app)
 * HDR dosen't seems to work (no side effects, only photos are darker)
