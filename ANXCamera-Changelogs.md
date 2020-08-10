@@ -255,10 +255,11 @@ Create "/sdcard/.anxnolib" file to prevent PocoLibs installation <br>
 * Torch fix by @Luffitys <br>
 * OTA bootloop fix again by @Dyneteve <br>
 * Violet changes by @Dyneteve <br>
-
-## v112 - AOSP P:
-* * First build for equuleus and raphael <br>
+* First build for equuleus and raphael <br>
 * Preferences from darkside <br>
+
+## v112 - OOS P:
+* - <br>
 
 ## v111 - AOSP P:
 * persist.vendor.camera.enableAdvanceFeatures=0x3ff thanks to @mariuszpurwin 
@@ -282,3 +283,4 @@ Create "/sdcard/.anxnolib" file to prevent PocoLibs installation <br>
 * Updated to 9 5 17 <br>
 * Upstream fixes thanks to @Luffitys <br>
 * Included whyred support <br>
+
