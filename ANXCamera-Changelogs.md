@@ -1,34 +1,34 @@
-## v190 Q:
+## v190 AOSP 10:
 * Complete Re-port from Poco F2 Pro 20.7.2 <br>
 * Introducing new long exposure feature as recently featured on [xda-developers](https://www.xda-developers.com/xiaomi-testing-google-camera-astrophotography-mode-miui-12-camera/) <br>
 * Introducing ANXFrameworks which should be installed along ANXCamera <br>
 
-## v185 Q:
+## v185 AOSP 10:
 * Add joyeuse, excalibur, RMX1971 and RMX1992L1 support <br>
 * Add riru storage isolation module support <br>
 * Add missing raphelin and davincin to no-notch models <br>
 * Disable Tiktok Stickers for all devices (avoid crashing of short video mode) <br>
 * Add Curtana support <br>
 
-## v184 Q:
+## v184 AOSP 10:
 * Fix bootloop coz of missing priv-app permissions of ANXExtraPhoto. Thanks to @rcstar6696 <br>
 
-## v183 Q:
+## v183 AOSP 10:
 * Fixed missing features files thanks to @sarveshrulz <br>
 * Fixed Document Mode and IDCard Scanner <br>
 * Added RealmeXT RMX1921 support thanks to @officialpro <br>
 **Note:** Bug reports for Realme won't be entertained in this group <br>
 
-## v182 AOSP Q:
+## v182 AOSP 10:
 * HEIF Disabled by default <br>
 * Added ANX India and ANX China cheatcodes <br>
 * Added support to region specific features <br>
 
-## v181 AOSP Q:
+## v181 AOSP 10:
 * Based on Mi 10 Pro <br>
 * First Miui 12 Camera Build <br>
 
-## v180 AOSP P and Q:
+## v180 AOSP P and 10:
 * Decoupled Android One cheatcodes
 * Add ANX Global and ANX International cheatcodes <br>
 * Trying to fix last mode launch from Lock Screen <br>
@@ -38,41 +38,41 @@
 * Use along with ANXCamera Pro v88+ <br>
 **Final P Build** <br>
 
-## v179 AOSP P and Q:
+## v179 AOSP P and 10:
 * [Add 55 More Devices](https://t.me/ANXMiuiCameraChat/230939) <br>
 * Add device codename logging to firebase <br>
 * Use ANXMODEL instead of Build.Model <br>
 
-## v178 AOSP P and Q:
+## v178 AOSP P and 10:
 * Add Phoenix and Wayne Features <br>
 * Add Firebase Analytics <br>
 * Add Permissions Asker <br>
 
-## v177 AOSP P and Q:
+## v177 AOSP P and 10:
 * Add Phoenix <br>
 * Unlock Mimoji for Global Miui <br>
 * Give Permissions Manually <br>
 
-## v175 AOSP P and Q:
+## v175 AOSP P and 10:
 * Cheatcodes Path changed so as to not require root <br>
 * User needs to give permission manually <br> 
 
-## v174 AOSP P and Q:
+## v174 AOSP P and 10:
 * Fixed the v173 bork <br>
 * Add notch support <br>
 
-## v173 AOSP P and Q:
+## v173 AOSP P and 10:
 * Added Pie Support <br>
 * Added VLOG to Violet and Lavender <br>
 * Improvements for YSL <br>
 * Faster experimentation for features <br>
 * Ping us here to know more about this experiments <br>
 
-## v172: AOSP Q
+## v172: AOSP
 * Reverted MIUI breaking change <br>
 * New Big Pixxel Mode <br>
 
-## v171: AOSP Q
+## v171: AOSP
 * Enabled SuperEIS for davinci, davinciin, raphael, raphaelin, cepheus and ginkgo <br>
 * Enabled document mode for cepheus, davinci, davinciin, dipper, ginkgo, polaris, raphael, raphaelin and violet <br>
 * Fixed kaleidoscope for non-india devices
@@ -84,14 +84,14 @@
 * Fixed Preferences <br>
 * ANXMimoji module no longer needed, so uninstall it <br>
 
-## v170: AOSP Q
+## v170: AOSP
 * Customizable Watermarks for few devices <br>
 * Fixed F-Stop Slider in PRO Mode <br>
 * Attempted Fix for Mimoji <br>
 * Now uses ro.product.vendor.device instead of ro.product.device <br>
 * Enabled VLOG and kaleidoscope for more devices <br>
 
-## v169: AOSP Q
+## v169: AOSP
 * New Icon thanks to @rshbfn <br>
 * Port based on miui_PHOENIXININGlobal_V11.0.4.0.QGHINXM_fad80cd58f_10.0 <br>
 * Filters fixed <br>
