@@ -33,4 +33,4 @@ No longer supported devices
 
 Pending Test:
 
-andromeda angelica apollo atom banana begonia bomb cannon cas cezanne cmi crux curtana dandelion davinci dipper draco equuleus excalibur galahad gauguin ginkgo gram grus hercules karna lancelot laurel_sprout laurus lavender lmi merlin monet olive perseus phoenix picasso pine pyxis raphael shiva sirius toco tucana umi ursa vangogh vela violet willow
+andromeda angelica apollo atom banana begonia bomb cannon cas cezanne cmi crux curtana dandelion davinci dipper draco equuleus excalibur galahad gauguin ginkgo gram grus hercules karna lancelot laurel_sprout laurus lavender lmi merlin monet olive perseus phoenix picasso pine raphael shiva sirius toco tucana umi ursa vangogh vela violet willow
