@@ -248,15 +248,15 @@ Create "/sdcard/.anxnolib" file to prevent PocoLibs installation <br>
 * WhyredyFix by @ehkagetgue <br>
 
 ## v115 - AOSP P:
-* Platina Build <br>
-* Violet doesn't like Bery's Mod Libs <br>
+* Platina build <br>
+* Violet doesn't like bery's mod libs <br>
 
 ## v114 - AOSP P:
 * Torch fix by @Luffitys <br>
 * OTA bootloop fix again by @Dyneteve <br>
-* Violet Changes by @Dyneteve <br>
-* First Build for equuleus and raphael <br>
-* Preferences from Darkside <br>
+* Violet changes by @Dyneteve <br>
+* First build for equuleus and raphael <br>
+* Preferences from darkside <br>
 
 ## v112 - OOS P:
 * -
