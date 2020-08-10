@@ -54,7 +54,7 @@
 * Give Permissions Manually <br>
 
 ## v175 - AOSP P and 10:
-* Cheatcodes Path changed so as to not require root <br>
+* Cheatcodes path changed so as to not require root <br>
 * User needs to give permission manually <br> 
 
 ## v174 - AOSP P and 10:
