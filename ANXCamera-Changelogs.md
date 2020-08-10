@@ -168,19 +168,28 @@
 * Mimoji is now a separate add-on #fix_mimoji <br>
 * Portrait fixed for cepheus, raphael, davinci, violet and maybe lavender. Use #fix_custlibs <br>
 
-## v140 - ANXCamera4OOS P:
+## v140 - OOS P:
 * Upstream up to V139 <br>
 
 ## v139 - AOSP P:
 * 960FPS for everyone <br>
-* Fix wideselfie for ugly people <br>
-* Add cactus, cereus, laurel_sprout, lotus, nitrogen, onc, riva, rosy, tiare and ursa <br>
+
+## v137 - AOSP P:
+* Fix WideSelfie for Ugly People <br>
+* Add cactus cereus laurel_sprout lotus nitrogen onc riva rosy tiare and ursa <br>
 * Test chiron, jason, mido, sagit, sakura, vince and wayne <br>
-* Fixed libs for davinci (davinci hates pocolibs) <br>
+
+## v133 - AOSP P:
+* Fixed Libs for davinci (davinci hates pocolibs) <br>
+* Added few missing libs thanks to @Luffitys <br>
+
+## v130 - AOSP P:
 * WideSelfie/SelfiePanorama for all <br>
 * Disabled Debug mode <br>
 * Raphy hates pocolibs <br>
 * Please ensure Beauty mode is disabled when taking wideselfies <br>
+
+## v129 - AOSP P:
 * All Bugs fixed for violet by @Dyneteve <br>
 * Mimoji spam fixed <br>
 * Mimoji for all <br>
