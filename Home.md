@@ -1,6 +1,8 @@
 # ANXCamera
 by [AEonAX](https://github.com/XEonAX)
 
+![ANXCamera](https://i.ibb.co/XFFHj2V/IMG-20200810-114941-227.png)
+
 [Changelogs](https://github.com/nckmml/ANXCamera/wiki/ANXCamera-Changelogs)
 
 ## FAQ
