@@ -6,9 +6,12 @@ by [AEonAX](https://github.com/XEonAX)
 [Changelogs](https://github.com/nckmml/ANXCamera/wiki/ANXCamera-Changelogs)
 
 ## FAQ
-* **I am on Android 9, which version should I use?** - Recommended version for Android Pie is v180. Might cause bootloop on Rom update if not disabled before updating the Rom.
-* **I am getting "Can't connect to camera" in Portrait mode.** - Try 48MPFix or ANXCustlibs. If these don't fix it for you, it's likely that your rom / vendor is not fully compatible.
-* **How do I make it work on OxygenOS?** - [Click here](https://github.com/nckmml/ANXCamera/wiki/OxygenOS) for more info about OxygenOS support.
+* **I am on Android 9, which version should I use?** <br>
+- Recommended version for Android Pie is v180. Might cause bootloop on Rom update if not disabled before updating the Rom.
+* **I am getting "Can't connect to camera" in Portrait mode.** <br>
+- Try 48MPFix or ANXCustlibs. If these don't fix it for you, it's likely that your rom / vendor is not fully compatible.
+* **How do I make it work on OxygenOS?**<br>
+- [Click here](https://github.com/nckmml/ANXCamera/wiki/OxygenOS) for more info about OxygenOS support.
 
 ## Supported devices
 Updated wiki's
