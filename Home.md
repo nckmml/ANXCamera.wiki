@@ -3,7 +3,8 @@ by [AEonAX](https://github.com/XEonAX)
 
 ![ANXCamera](https://i.ibb.co/XFFHj2V/IMG-20200810-114941-227.png)
 
-[Changelogs](https://github.com/nckmml/ANXCamera/wiki/ANXCamera-Changelogs)
+## Changelogs
+[Click here](https://github.com/nckmml/ANXCamera/wiki/ANXCamera-Changelogs).
 
 ## FAQ
 * **I am on Android 9, which version should I use?** <br>
