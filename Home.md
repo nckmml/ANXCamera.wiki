@@ -11,10 +11,11 @@ by [AEonAX](https://github.com/XEonAX)
 * **I am getting "Can't connect to camera" in Portrait mode.** <br>
 - Try 48MPFix or ANXCustlibs. If these don't fix it for you, it's likely that your rom / vendor is not fully compatible.
 *  **ANXCamera support MIUI based rom?** <br>
-No, although we are aware in some phones may works fine. **Note:** Don't report any issues if you are using a MIUI based rom. <br>
+- No, although we are aware in some phones may works fine. **Note:** Don't report any issues if you are using a MIUI based rom. <br>
 * **How do I make it work on OxygenOS?**<br>
 - [Click here](https://github.com/nckmml/ANXCamera/wiki/OxygenOS) for more info about OxygenOS support.
-* **ANXCamera support external microphone recording?** No, ask Xiaomi to implement this feature and you will get it.
+* **ANXCamera support external microphone recording?** <br>
+- No, ask Xiaomi to implement this feature and you will get it. <br>
 
 ## Supported devices
 Updated wiki's
