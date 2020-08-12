@@ -7,7 +7,7 @@ by [AEonAX](https://github.com/XEonAX)
 
 ## FAQ
 * **I am on Android 9, which version should I use?** <br>
-Recommended version for Android Pie is v180. Might cause bootloop on Rom update if not disabled before updating the Rom.
+Recommended version for Android Pie is v180. Might cause bootloop on rom update if not disabled before updating the rom.
 * **I am getting "Can't connect to camera" in Portrait mode.** <br>
 Try 48MPFix or ANXCustlibs. If these don't fix it for you, it's likely that your rom / vendor is not fully compatible.
 *  **ANXCamera support MIUI based rom?** <br>
