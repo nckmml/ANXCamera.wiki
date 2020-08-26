@@ -22,7 +22,7 @@ No, ask Xiaomi to implement this feature and you will get it. <br>
 Updated wiki's
 * [cepheus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-%23cepheus)
 * [beryllium](https://github.com/nckmml/ANXCamera/wiki/Poco-F1-%23beryllium)
-* [lavender](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-7-#lavender)
+* [lavender](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-7-%23lavender)
 * [onc/onclite](https://github.com/nckmml/ANXCamera/wiki/Redmi-7-%23onc-%23onclite)
 * [polaris](https://github.com/nckmml/ANXCamera/wiki/Mi-Mix-2S-%23polaris)
 * [pyxis](https://github.com/nckmml/ANXCamera/wiki/Mi-9-Lite-%23pyxis)
