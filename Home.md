@@ -22,6 +22,7 @@ No, ask Xiaomi to implement this feature and you will get it. <br>
 Updated wiki's
 * [cepheus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-%23cepheus)
 * [beryllium](https://github.com/nckmml/ANXCamera/wiki/Poco-F1-%23beryllium)
+* [lavender](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-7-#lavender)
 * [onc/onclite](https://github.com/nckmml/ANXCamera/wiki/Redmi-7-%23onc-%23onclite)
 * [polaris](https://github.com/nckmml/ANXCamera/wiki/Mi-Mix-2S-%23polaris)
 * [pyxis](https://github.com/nckmml/ANXCamera/wiki/Mi-9-Lite-%23pyxis)
@@ -31,7 +32,6 @@ Outdated wiki's
 * [dipper](https://github.com/nckmml/ANXCamera/wiki/Mi-8-(dipper))
 * [grus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-SE-(grus))
 * [laurel_sprout](https://github.com/nckmml/ANXCamera/wiki/Mi-A3-(laurel_sprout))
-* [lavender](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-7-(lavender))
 * [raphael](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-Pro-&-Mi-9T-Pro-(raphael))
 * [sirius](https://github.com/nckmml/ANXCamera/wiki/Mi-8-SE-(Sirius))
 * [violet](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-7-Pro-(violet))
