@@ -44,7 +44,8 @@ No, ask Xiaomi to implement this feature and you will get it. <br>
 * **I have encountered a bootloop after have flash ANXCamera and ANXFramework, what I can do?** <br>
 Flash the add-on Bootloop Fix v190. You can find it [here](https://camera.aeonax.com/#addons).<br>
 * **My rom use OSS custom vendor with AOSP Camera Provider. I have issues with Portrait and wrong lenses. How I can fix these issues?** <br>
-Flash the add-on ANXCameraProvider. You can find it [here](https://camera.aeonax.com/#addons).<br>
+Try flash the add-on ANXCameraProvider. You can find it [here](https://camera.aeonax.com/#addons).<br>
+**Note:** This is an highly experimental add-on and it may don't work for you phone. Try it at your own risk.
 
 ## Supported devices
 Updated wiki's
