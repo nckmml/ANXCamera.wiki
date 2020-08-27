@@ -16,6 +16,13 @@ by [AEonAX](https://github.com/XEonAX)
 **6.** Reboot and enjoy. <br>
 **7.** If you have follow our steps for install ANXCamera and you have encountered a problem, check your [FAQ](https://github.com/nckmml/ANXCamera/wiki#faq) before asking any questions. <br>
 
+## How to uninstall ANXCamera?
+**1.** Uninstall ANXCamera and all add-ons from Magisk Manager. <br>
+**2.** In case your phone for some reason bootloop, you can remove these folders with the recovery file manager: <br>
+`/data/adb/modules/ANXFramework <br>
+/data/adb/modules/ANXCamera <br>
+...`
+
 ## FAQ
 * **I am on Android 9, which version should I use?** <br>
 Recommended version for Android Pie is v180. Might cause bootloop on rom update if not disabled before updating the rom.
