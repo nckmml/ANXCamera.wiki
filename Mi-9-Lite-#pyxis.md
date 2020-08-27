@@ -25,7 +25,7 @@ https://github.com/ivecera/anx_pyxis_fix/
 
  ## Tested Versions
 * ANXCamera v190: Almost fully working. 
-* Tested by [@ffpp2003](https://t.me/ffpp2003) with BlissROM 12.10 (08.09.20) and Firmware 20.08.06.
+* Tested by [@ffpp2003](https://t.me/ffpp2003) with Resurrection Remix ROM.
 
 <br> **Bugs:** <br>
 * Zoom will not make any effect on normal "Photo" mode. Video and Pro mode can succesfuly take photos with zoom
@@ -52,8 +52,6 @@ This app will help you to unlock new features and modes in ANXCamera.
 > [Google Play Store link](https://play.google.com/store/apps/details?id=com.aeonax.camerapro)
 
  # Tested Codes
-* Hand Gestures <br>
-> Set Hand Gestures **False** <br>
 * Portrait Lighting Front/Crash <br>
 > Set Portrait Lighting Front/Crash **False** <br>
 
