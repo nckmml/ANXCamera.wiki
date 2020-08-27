@@ -4,7 +4,7 @@ by [AEonAX](https://github.com/XEonAX)
 ![ANXCamera](https://i.ibb.co/DWvD8Kz/68747470733a2f2f692e6962622e63.png)
 
 ## Changelogs
-[Click here](https://github.com/nckmml/ANXCamera/wiki/ANXCamera-Changelogs).
+You can find all changelogs [here](https://github.com/nckmml/ANXCamera/wiki/ANXCamera-Changelogs).
 
 ## How to install ANXCamera?
 * Check if your device is listed in our updated wiki [here](https://github.com/nckmml/ANXCamera/wiki#supported-devices), otherwise try to follow the steps below. <br>
