@@ -1,4 +1,4 @@
-![**Redmi Note 7 #lavender**](https://i.ibb.co/7QxV0Nn/output-onlinepngtools-1.png)
+![**Redmi Note 7 #lavender**](https://i.ibb.co/M2pgNZ0/Photo-1598538355012.png)
 
  ## Compatible Roms
 * Should work with all AOSP 10 rom
