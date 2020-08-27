@@ -11,7 +11,7 @@
 * Unofficial fixes by [ivecera](https://github.com/ivecera/):
 https://github.com/ivecera/anx_pyxis_fix/
 
-**Note:** In case Portrait Mode doesn't work, you need to set SElinux Permissive. Flash Permissiver module via Magisk Manager.
+**Note:** In case Portrait Mode doesn't work, you need to set SElinux Permissive. Flash Permissiver module via Magisk Manager. <br>
 **Important:** In case you have encountered a bootloop after have flash ANXCamera v190 and ANXFramework v190, flash the add-on Bootloop Fix v190.
 
 ----------------------------------
