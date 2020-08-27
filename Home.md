@@ -20,7 +20,7 @@ by [AEonAX](https://github.com/XEonAX)
 * Uninstall ANXCamera and all add-ons from Magisk Manager. <br>
 * In case your phone for some reason bootloop, you can remove these folders with the recovery file manager: <br>
 `/data/adb/modules/ANXFramework`
-`/data/adb/modules/ANXCamera`
+`/data/adb/modules/ANXCamera` <br>
 `...` <br>
 
 ## FAQ
