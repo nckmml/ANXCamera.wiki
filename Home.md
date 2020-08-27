@@ -18,7 +18,7 @@ No, although we are aware in some phones may works fine. **Note:** Don't submit 
 * **ANXCamera support external microphone recording?** <br>
 No, ask Xiaomi to implement this feature and you will get it. <br>
 * **I have encountered a bootloop after have flash ANXCamera and ANXFramework, what I can do?** <br>
-Flash the add-on Bootloop Fix v190. You can find it [here](https://camera.aeonax.com/#addons)<br>
+Flash the add-on Bootloop Fix v190. You can find it [here](https://camera.aeonax.com/#addons).<br>
 
 ## Supported devices
 Updated wiki's
