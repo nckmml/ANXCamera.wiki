@@ -16,7 +16,7 @@ https://github.com/ivecera/anx_pyxis_fix/
 
 ----------------------------------
 
-**Note:** ANXCamera v180 and v185 requires the following add-on
+ANXCamera v180 and v185 requires the following add-on
 * 48MPFIXQ v181 by Noid
 * Unofficial fixes by [ivecera](https://github.com/ivecera/):
 https://github.com/ivecera/anx_pyxis_fix/
