@@ -6,6 +6,9 @@ by [AEonAX](https://github.com/XEonAX)
 ## Changelogs
 [Click here](https://github.com/nckmml/ANXCamera/wiki/ANXCamera-Changelogs).
 
+## How to install ANXCamera?
+
+
 ## FAQ
 * **I am on Android 9, which version should I use?** <br>
 Recommended version for Android Pie is v180. Might cause bootloop on rom update if not disabled before updating the rom.
