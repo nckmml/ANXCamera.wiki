@@ -12,7 +12,7 @@
 **Note:** In case Portrait Mode doesn't work, you need to set SElinux Permissive. Flash Permissiver module via Magisk Manager.
 **Important:** In case you have encountered a bootloop after have flash ANXCamera v190 and ANXFramework v190, flash the add-on Bootloop Fix v190.
 ----------------------------------
-**Note:** ANXCamera v180 and v185 requires only the following add-on
+ANXCamera v180 and v185 requires only the following add-on
 * ANXCustLibs v160
 
 > <br> You can find the add-ons [here](https://camera.aeonax.com/#postdownloads).
