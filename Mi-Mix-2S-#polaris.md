@@ -1,7 +1,7 @@
 ![**Mi Mix 2S #polaris**](https://i.ibb.co/3fjDRJV/FAVPNG-xiaomi-mi-mix-2s-qualcomm-snapdragon-Wtksm1r-B.png)
 
  ## Compatible Roms
-* Should work with all AOSP 10 rom (except LineageOS, Pixel Experience, Pixel Experience Plus and ShapeShiftOS)
+* Should work with all AOSP 10 rom
 * May work with MIUI, but please don't report bugs if there's any 
 * V180 is the last build for Android Pie
 * Bug and working features may be vary from different rom/kernel
@@ -10,6 +10,7 @@
 * ANXFramework v190 <br>
 * ANXCustLibsQ v160 <br>
 **Note:** In case Portrait Mode doesn't work, you need to set SElinux Permissive. Flash Permissiver module via Magisk Manager.
+* **Important:** In case you have encountered a bootloop after have flash ANXCamera v190 and ANXFramework v190, flash the add-on Bootloop Fix v190.
 ----------------------------------
 **Note:** ANXCamera v180 and v185 requires only the following add-on
 * ANXCustLibs v160
