@@ -73,3 +73,5 @@ andromeda angelica apollo atom banana begonia bomb cannon cas cezanne cmi crux c
 
 Check our site [here](https://camera.aeonax.com/). <br>
 Check our telegram group [here](https://t.me/ANXMiuiCameraChat). <br>
+Check AEonAX Studios games for android [here](https://play.google.com/store/apps/dev?id=7080465608140581792). <br>
+Check AEonAX Studios telegram group [here](https://t.me/ANXStudios). <br>
