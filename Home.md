@@ -19,6 +19,7 @@ You can find all changelogs [here](https://github.com/nckmml/ANXCamera/wiki/ANXC
 * Download latest ANXCamera from [here](https://camera.aeonax.com/#predownloads) and latest ANXFramework from [here](https://camera.aeonax.com/#addons). <br>
 * Flash the downloaded archives in Magisk Manager. <br>
 * Reboot and enjoy. <br>
+* Install ANXCamera Pro from [here](https://play.google.com/store/apps/details?id=com.aeonax.camerapro).<br>
 * If you have follow our steps for install ANXCamera and you have encountered a problem, check your [FAQ](https://github.com/nckmml/ANXCamera/wiki#faq) before asking any questions. <br>
 
 ## How to uninstall ANXCamera?
