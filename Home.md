@@ -68,3 +68,8 @@ No longer supported devices
 # Pending test:
 
 andromeda angelica apollo atom banana begonia bomb cannon cas cezanne cmi crux curtana dandelion davinci dipper draco equuleus excalibur galahad gauguin ginkgo gram grus hercules karna lancelot laurel_sprout laurus lavender lmi merlin monet olive perseus phoenix picasso pine raphael shiva sirius toco tucana umi ursa vangogh vela violet willow
+
+## Community
+
+Check our site [here](https://camera.aeonax.com/). <br>
+Check our telegram group [here](https://t.me/ANXMiuiCameraChat). <br>
