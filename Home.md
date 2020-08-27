@@ -7,14 +7,14 @@ by [AEonAX](https://github.com/XEonAX)
 [Click here](https://github.com/nckmml/ANXCamera/wiki/ANXCamera-Changelogs).
 
 ## How to install ANXCamera?
-**1.** Check if your device is listed in our updated wiki [here](https://github.com/nckmml/ANXCamera/wiki#supported-devices), otherwise try to follow the steps below.
-**2.** Make a backup of your data
-**3.** In case your phone is encrypted, momentarily remove your pin/password of the lockscreen, so the recovery didn't ask for it.
-**Note:** We suggest to follow this step because one user had a broken recovery and he complained with us that his recovery can't decrypt the password, so he was unable to remove anx camera modules and he had the only choice to format data because it's phone bootlooped.
-**4.** Download latest ANXCamera from [here](https://camera.aeonax.com/#predownloads) and ANXFramework from [here](https://camera.aeonax.com/#addons).
-**5.** Flash the downloaded archives in Magisk Manager.
-**6.** Reboot and enjoy.
-**7.** If you have follow our steps for install ANXCamera and you have encountered a problem, check your [FAQ](https://github.com/nckmml/ANXCamera/wiki#faq) before asking any questions.
+**1.** Check if your device is listed in our updated wiki [here](https://github.com/nckmml/ANXCamera/wiki#supported-devices), otherwise try to follow the steps below. <br>
+**2.** Make a backup of your data. <br>
+**3.** In case your phone is encrypted, momentarily remove your pin/password of the lockscreen, so the recovery didn't ask for it. <br>
+**Note:** We suggest to follow this step because one user had a broken recovery and he complained with us that his recovery can't decrypt the password, so he was unable to remove anx camera modules and he had the only choice to format data because it's phone bootlooped. <br>
+**4.** Download latest ANXCamera from [here](https://camera.aeonax.com/#predownloads) and latest ANXFramework from [here](https://camera.aeonax.com/#addons). <br>
+**5.** Flash the downloaded archives in Magisk Manager. <br>
+**6.** Reboot and enjoy. <br>
+**7.** If you have follow our steps for install ANXCamera and you have encountered a problem, check your [FAQ](https://github.com/nckmml/ANXCamera/wiki#faq) before asking any questions. <br>
 
 ## FAQ
 * **I am on Android 9, which version should I use?** <br>
