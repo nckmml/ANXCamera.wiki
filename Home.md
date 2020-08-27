@@ -48,7 +48,7 @@ Flash the add-on Bootloop Fix v190. You can find it [here](https://camera.aeonax
 Try flash the add-on ANXCameraProvider. You can find it [here](https://camera.aeonax.com/#addons).<br>
 **Note:** This is an highly experimental add-on and it might not work for your phone. Try it at your own risk.
 
-## Supported devices
+## Devices list
 Updated wiki's
 * [beryllium](https://github.com/nckmml/ANXCamera/wiki/Poco-F1-%23beryllium)
 * [cepheus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-%23cepheus)
@@ -66,7 +66,7 @@ Outdated wiki's
 * [sirius](https://github.com/nckmml/ANXCamera/wiki/Mi-8-SE-(Sirius))
 * [violet](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-7-Pro-(violet))
 
-No longer supported devices
+No longer supported
 * [whyred](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-5-(whyred))
 
 # Pending test:
