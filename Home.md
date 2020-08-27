@@ -21,7 +21,7 @@ by [AEonAX](https://github.com/XEonAX)
 **2.** In case your phone for some reason bootloop, you can remove these folders with the recovery file manager: <br>
 `/data/adb/modules/ANXFramework <br>
 /data/adb/modules/ANXCamera <br>
-...`
+...` <br>
 
 ## FAQ
 * **I am on Android 9, which version should I use?** <br>
