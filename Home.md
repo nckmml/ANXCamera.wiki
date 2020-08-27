@@ -6,6 +6,10 @@ by [AEonAX](https://github.com/XEonAX)
 ## Changelogs
 You can find all changelogs [here](https://github.com/nckmml/ANXCamera/wiki/ANXCamera-Changelogs).
 
+## Downloads
+* You can find ANXCamera [here](https://camera.aeonax.com/#predownloads). <br>
+* You can find the add-ons [here](https://camera.aeonax.com/#addons). <br>
+
 ## How to install ANXCamera?
 * Check if your device is listed in our updated wiki [here](https://github.com/nckmml/ANXCamera/wiki#supported-devices), otherwise try to follow the steps below. <br>
 * Make a backup of your data. <br>
