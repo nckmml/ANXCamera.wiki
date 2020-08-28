@@ -12,7 +12,7 @@ You can find all changelogs [here](https://github.com/nckmml/ANXCamera/wiki/ANXC
 * You can find ANXCamera Pro [here](https://play.google.com/store/apps/details?id=com.aeonax.camerapro).
 
 ## How to install ANXCamera?
-* Check if your device is listed in our updated wiki [here](https://github.com/nckmml/ANXCamera/wiki#supported-devices), otherwise try to follow the steps below. <br>
+* Check if your device is listed in our updated wiki [here](https://github.com/nckmml/ANXCamera/wiki#devices-list), otherwise try to follow the steps below. <br>
 * Make a backup of your data. <br>
 * In case your phone is encrypted, momentarily remove your pin/password of the lockscreen, so the recovery didn't ask for it. <br>
 **Note:** We suggest to follow this step because one user had a broken recovery and he complained with us that his recovery can't decrypt the password, so he was unable to remove anx camera modules and he had the only choice to format data because it's phone bootlooped. <br>
