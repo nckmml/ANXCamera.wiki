@@ -49,7 +49,7 @@ Flash the add-on Bootloop Fix v190. You can find it [here](https://camera.aeonax
 * **My rom use OSS custom vendor with AOSP Camera Provider. I have issues with portrait mode and wrong lenses.** <br>
 Try flash the add-on ANXCameraProvider. You can find it [here](https://camera.aeonax.com/#addons).<br>
 **Note:** This is an highly experimental add-on and it might not work for your phone. Try it at your own risk.
-* **The brightness stuck at maximum after have flash ANXCamera and ANXFramework. <br>
+* **The brightness stuck at maximum after have flash ANXCamera and ANXFramework.** <br>
 There's no fix for it yet. By the way this bug is FOD implementation related.
 
 ## Devices list
