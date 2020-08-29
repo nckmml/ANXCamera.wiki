@@ -32,7 +32,7 @@ You can find all changelogs [here](https://github.com/nckmml/ANXCamera/wiki/ANXC
 ## FAQ
 * **I am on Android 9, which version should I use?** <br>
 Recommended version for Android Pie is v180. Might cause bootloop on rom update if not disabled before updating the rom.
-* **I am getting black screen when I open ANXCamera.**
+* **I am getting black screen when I open ANXCamera.** <br>
 Enable all permissions manually.
 * **I am getting "Can't connect to camera" in Portrait mode.** <br>
 Try 48MPFix or ANXCustlibs. If these don't fix it for you, it's likely that your rom / vendor is not fully compatible.
