@@ -36,7 +36,7 @@ Recommended version for Android Pie is v180. Might cause bootloop on rom update 
 Enable all permissions manually.
 * **I am getting "Can't connect to camera" in Portrait mode.** <br>
 Try 48MPFix or ANXCustlibs. If these don't fix it for you, it's likely that your rom / vendor is not fully compatible.
-* **My front camera crash, what I can do?**<br>
+* **My front camera crash.**<br>
 Try set Hand Gestures to False with ANXCamera Pro. You can find it [here](https://play.google.com/store/apps/details?id=com.aeonax.camerapro).
 *  **ANXCamera support MIUI based rom?** <br>
 No, although we are aware in some phones may works fine. **Note:** Don't submit any bug report/log if you are using a MIUI based rom because it will be ignored. <br>
@@ -44,9 +44,9 @@ No, although we are aware in some phones may works fine. **Note:** Don't submit 
 [Click here](https://github.com/nckmml/ANXCamera/wiki/OxygenOS) for more info about OxygenOS support.
 * **ANXCamera support external microphone recording?** <br>
 No, ask Xiaomi to implement this feature and you will get it. <br>
-* **I have encountered a bootloop after have flash ANXCamera and ANXFramework, what I can do?** <br>
+* **I have encountered a bootloop after have flash ANXCamera and ANXFramework.** <br>
 Flash the add-on Bootloop Fix v190. You can find it [here](https://camera.aeonax.com/#addons).<br>
-* **My rom use OSS custom vendor with AOSP Camera Provider. I have issues with portrait mode and wrong lenses. How I can fix these issues?** <br>
+* **My rom use OSS custom vendor with AOSP Camera Provider. I have issues with portrait mode and wrong lenses.** <br>
 Try flash the add-on ANXCameraProvider. You can find it [here](https://camera.aeonax.com/#addons).<br>
 **Note:** This is an highly experimental add-on and it might not work for your phone. Try it at your own risk.
 
