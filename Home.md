@@ -60,13 +60,13 @@ Updated wiki's
 * [onc/onclite](https://github.com/nckmml/ANXCamera/wiki/Redmi-7-%23onc-%23onclite)
 * [polaris](https://github.com/nckmml/ANXCamera/wiki/Mi-Mix-2S-%23polaris)
 * [pyxis](https://github.com/nckmml/ANXCamera/wiki/Mi-9-Lite-%23pyxis)
+* [raphael](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-Pro-&-Mi-9T-Pro-(raphael))
 
 Outdated wiki's
 * [davinci](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-&-Mi-9T-(davinci))
 * [dipper](https://github.com/nckmml/ANXCamera/wiki/Mi-8-(dipper))
 * [grus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-SE-(grus))
 * [laurel_sprout](https://github.com/nckmml/ANXCamera/wiki/Mi-A3-(laurel_sprout))
-* [raphael](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-Pro-&-Mi-9T-Pro-(raphael))
 * [sirius](https://github.com/nckmml/ANXCamera/wiki/Mi-8-SE-(Sirius))
 * [violet](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-7-Pro-(violet))
 
