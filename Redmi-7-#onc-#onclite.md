@@ -39,8 +39,8 @@ This app will help you to unlock new features and modes in ANXCamera.
 
 * Dynamic shots <br>
 > Set Dynamic shots **True** <br>
-* Front Camera AI <br>
-> Set Front Camera AI **True** <br>
+* AI <br>
+> Set AI **False** <br>
 * Portrait AI <br>
 > Set Portrait AI **True** <br>
 * Long Exposure <br>
