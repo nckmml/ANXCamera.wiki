@@ -1,4 +1,4 @@
-![**Redmi Note 7 Pro #violet**]()
+![**Redmi Note 7 Pro #violet**](https://i.ibb.co/8bLBY1M/Png-Item-1245649.png)
 
  ## Compatible Roms
 * Should work with all AOSP 10 rom
