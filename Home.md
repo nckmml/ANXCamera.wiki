@@ -52,7 +52,7 @@ Try flash the add-on ANXCameraProvider. You can find it [here](https://camera.ae
 * **The brightness stuck at maximum after have flash ANXCamera and ANXFramework.** <br>
 There's no fix for it yet. By the way this bug is FOD implementation related.
 * **ANXCamera support Android R?**
-Not yet. 
+Not yet.<br> 
 
 ## Devices list
 Updated wiki's
