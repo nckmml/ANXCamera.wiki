@@ -16,6 +16,8 @@ You can find all changelogs [here](https://github.com/nckmml/ANXCamera/wiki/ANXC
 * Make a backup of your data. <br>
 * In case your phone is encrypted, momentarily remove your pin/password of the lockscreen, so the recovery didn't ask for it. <br>
 **Note:** We suggest to follow this step because one user had a broken recovery and he complained with us that his recovery can't decrypt the password, so he was unable to remove anx camera modules and he had the only choice to format data because it's phone bootlooped. <br>
+* Use any custom recovery that supports file manager like for eg. TWRP or OrangeFox recovery's, so in case you encounter any problem with our modules, you can easily remove them by follow the instructions that you can find [here](https://github.com/nckmml/ANXCamera/wiki#how-to-uninstall-anxcamera).
+**Note:** We strongly suggest you to don't use AOSP/LineageOS Recovery's because they are not user-friendly in case you have to remove our modules. <br>
 * Download latest ANXCamera from [here](https://camera.aeonax.com/#predownloads) and latest ANXFramework from [here](https://camera.aeonax.com/#addons). <br>
 * Flash the downloaded archives in Magisk Manager. <br>
 * Reboot and enjoy. <br>
@@ -24,6 +26,7 @@ You can find all changelogs [here](https://github.com/nckmml/ANXCamera/wiki/ANXC
 
 ## How to uninstall ANXCamera?
 * Uninstall ANXCamera and all add-ons from Magisk Manager. <br>
+* Be sure to have follow our installation guide. <br>
 * In case your phone for some reason bootloop, you can remove these folders with the recovery file manager: <br>
 `/data/adb/modules/ANXFramework`
 `/data/adb/modules/ANXCamera` <br>
