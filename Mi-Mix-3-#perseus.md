@@ -1,4 +1,4 @@
-![**Mi Mix 3 #perseus**](https://i.ibb.co/s6PStSs/kindpng-27183.png)
+![**Mi Mix 3 #perseus**](https://i.ibb.co/DCvP8Hk/Mi-MIX-3-15-e1562579826243.png)
 
  ## Compatible Roms
 * Should work with all AOSP 10 rom
