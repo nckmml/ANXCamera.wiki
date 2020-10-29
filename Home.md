@@ -54,6 +54,8 @@ Try flash the add-on ANXCameraProvider. You can find it [here](https://camera.ae
 **Note:** This is an highly experimental add-on and it might not work for your phone. Try it at your own risk.
 * **The brightness stuck at maximum after have flash ANXCamera and ANXFramework.** <br>
 There's no fix for it yet. By the way this bug is FOD implementation related.
+* **Why Google Photos show a low resolution when I take a 48mp photos or higher?** <br>
+Google Photos can't handle dynamically changing files properly. The file is in fact full resolution, it's just showing wrong in Google Photos. Use a file manager for check the real resolution.
 * **ANXCamera support Android R?** <br>
 Not yet.
 
