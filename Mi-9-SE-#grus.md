@@ -31,10 +31,8 @@ Night mode - shot a normal photo<br>
 In some modes picture has green grids<br>
 48mp mode save normal photos<br>
 Switching to front camera leads app to crash<br>
-Mimoji<br>
 AUX cameras<br>
 Slowmotion, portrait modes & vlog modes throw  “can’t connect to camera” error<br>
-Super moon mode<br>
 960 fps editor is disappeared<br>
 Dynamic photo is disappeared<br>
 AI Watermark is disappeared<br>
