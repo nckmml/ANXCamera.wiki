@@ -57,6 +57,9 @@ This app will help you to unlock new features and modes in ANXCamera.
 * 4K30EIS <br>
 > Set c_0x07 **True** <br>
 
+* AI Audio
+> Set c_35893_0x0006 **True** <br>
+
 * ANX China <br>
 > Set anx_china **True** <br>
 
@@ -92,6 +95,3 @@ This app will help you to unlock new features and modes in ANXCamera.
 
 * Video Tagging <br>
 > Set c_32889_0x0001 **True** <br>
-
-* AI Audio
-> Set c_35893_0x0006 **True** <br>
