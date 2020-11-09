@@ -53,3 +53,45 @@ This app will help you to unlock new features and modes in ANXCamera.
 > [Google Play Store link](https://play.google.com/store/apps/details?id=com.aeonax.camerapro)
 
  # Tested Codes
+
+* 4K30EIS <br>
+> Set c_0x07 **True** <br>
+
+* ANX China <br>
+> Set anx_china **True** <br>
+
+* Clone Mode <br>
+> Set c_27845_0x0004 **True** <br>
+
+* Dual Video <br>
+> Set c_35905_0x0001 **True** <br>
+
+* Kaleidoscope <br>
+> Set c_36658_0x0001 **True** <br>
+
+* Long exposure <br>
+> Set c_28196_0x0005 **True** <br>
+
+* Pro>Video ISO6400 <br>
+> Set c_0x5e **True** <br>
+
+* RAW <br>
+> Set c_r_i_m_m **True** <br>
+
+* SuperEIS <br>
+> Set c_22367_0x0007 **True** <br>
+
+* Timer Burst <br>
+> Set c_17042_0x0003 **True** <br>
+
+* Tracking moving objects <br>
+> Set c_0x17 **True** <br>
+
+* Ultrapixel Hybrid Zoom<br>
+> Set c_27810_0x0006 **True** <br>
+
+* Video Tagging <br>
+> Set c_32889_0x0001 **True** <br>
+
+* AI Audio
+> Set c_35893_0x0006 **True** <br>
