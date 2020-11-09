@@ -64,6 +64,7 @@ Updated wiki's
 * [beryllium](https://github.com/nckmml/ANXCamera/wiki/Poco-F1-%23beryllium)
 * [cepheus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-%23cepheus)
 * [dipper](https://github.com/nckmml/ANXCamera/wiki/Mi-8-%23dipper)
+* [grus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-SE-%23grus)
 * [lavender](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-7-%23lavender)
 * [onc/onclite](https://github.com/nckmml/ANXCamera/wiki/Redmi-7-%23onc-%23onclite)
 * [perseus](https://github.com/nckmml/ANXCamera/wiki/Mi-Mix-3-%23perseus)
