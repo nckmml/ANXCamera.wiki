@@ -56,8 +56,7 @@ Try flash the add-on ANXCameraProvider. You can find it [here](https://camera.ae
 There's no fix for it yet. By the way this bug is FOD implementation related.
 * **Why Google Photos show a low resolution when I take a 48mp photos or higher?** <br>
 Google Photos can't handle dynamically changing files properly. The file is in fact full resolution, it's just showing wrong in Google Photos. Use a file manager for check the real resolution.
-* **How do I fix mimoji2 not working?** Take a look at [this](https://t.me/ANXMiuiCameraChat/349383) post<br>
-
+* **How do I fix mimoji2 not working?** Take a look at [this post](https://t.me/ANXMiuiCameraChat/349383).<br>
 * **ANXCamera support Android R?** <br>
 Not yet.
 
