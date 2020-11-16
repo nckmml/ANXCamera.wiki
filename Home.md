@@ -58,7 +58,7 @@ There's no fix for it yet. By the way this bug is FOD implementation related.
 Google Photos can't handle dynamically changing files properly. The file is in fact full resolution, it's just showing wrong in Google Photos. Use a file manager for check the real resolution.
 * **How do I fix mimoji2 not working?**<br>
 Take a look at [this post](https://t.me/ANXMiuiCameraChat/349383).<br>
-* **I flash ANXCamera or their add-ons but the log show this error: Magisk Manager isn't supported, flash in TWRP. What I can do?** <br>
+* **I have flash ANXCamera (or their add-ons) but the log show this error: Magisk Manager isn't supported, flash in TWRP. What I can do?** <br>
 Do a backup of your data (just in case something weird happens), dirty flash your current rom then flash ANXCamera and their add-ons via Magisk Manager.
 * **ANXCamera support Android R?** <br>
 Not yet.
