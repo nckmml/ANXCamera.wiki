@@ -10,7 +10,7 @@
 * Bootloop Fix v190 <br>
 * ANXFramework v190 <br>
 * 48MPFIXQ v170 by Noid <br>
-**Note:** Our tester have report that with Magisk installation ANXCamera icon doesn't appear in the launcher drawer, so in this case we suggest to flash ANXCamera and their add-ons via Recovery.
+**Note:** Our tester have report that with Magisk installation ANXCamera icon doesn't appear in the launcher drawer, so in this case we suggest to flash ANXCamera and their add-ons via Recovery (don't use LineageOS recovery).
 ----------------------------------
 ANXCamera v180 and v185 requires only the following add-on
 * 48MPFIXQ v170 by Noid
