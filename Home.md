@@ -65,7 +65,7 @@ Not yet.
 
 ## Devices list
 Updated wiki's
-* [begonia](https://)
+* [begonia](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-8-Pro-%23begonia)
 * [beryllium](https://github.com/nckmml/ANXCamera/wiki/Poco-F1-%23beryllium)
 * [cepheus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-%23cepheus)
 * [dipper](https://github.com/nckmml/ANXCamera/wiki/Mi-8-%23dipper)
