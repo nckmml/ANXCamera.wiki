@@ -19,7 +19,7 @@ ANXCamera v180 and v185 requires only the following add-on
 
  ## Tested Versions
 * ANXCamera v190: Almost fully working. 
-* Tested by [@madcat0](https://t.me/madcat0) with LineageOS ROM.
+* Tested by [@madcat0](https://t.me/madcat0) with LineageOS 17.1 Unofficial ROM.
 
 <br> **Bugs:** <br>
 
