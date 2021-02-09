@@ -12,7 +12,6 @@
 * Bootloop Fix v190 <br>
 * ANXFramework v190 <br>
 * 48MPFIXQ v181 by Noid<br>
-**Note:** In case Portrait Mode doesn't work, you need to set SElinux Permissive. Flash Permissiver module via Magisk Manager.
 ----------------------------------
 ANXCamera v180 and v185 requires only the following add-on
 * 48MPFIXQ v181 by Noid
