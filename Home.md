@@ -24,14 +24,14 @@ You can find all changelogs [here](https://github.com/nckmml/ANXCamera/wiki/ANXC
 * Install ANXCamera Pro from [here](https://play.google.com/store/apps/details?id=com.aeonax.camerapro).<br>
 * If you have follow our steps for install ANXCamera and you have encountered a problem, check your [FAQ](https://github.com/nckmml/ANXCamera/wiki#faq) before asking any questions. <br>
 
-# How to install ANXCamera on Android 10? 
+## How to install ANXCamera on Android 10? 
 * Check if your device is listed in our updated wiki [here](https://github.com/nckmml/ANXCamera/wiki#devices-list), otherwise try to follow the steps below. <br>
 * Make a backup of your data. <br>
 * In case your phone is encrypted, momentarily remove your pin/password of the lockscreen, so the recovery didn't ask for it. <br>
 **Note:** We suggest to follow this step because one user had a broken recovery and he complained with us that his recovery can't decrypt the password, so he was unable to remove anx camera modules and he had the only choice to format data because it's phone bootlooped. <br>
 * Use any custom recovery that supports file manager like for eg. TWRP or OrangeFox recovery's, so in case you encounter any problem with our modules, you can easily remove them by follow the instructions that you can find [here](https://github.com/nckmml/ANXCamera/wiki#how-to-uninstall-anxcamera). <br>
 **Note:** We strongly suggest you to don't use AOSP/LineageOS Recovery's because they are not user-friendly in case you need to remove our modules and you are not able to boot to system. <br>
-* Download latest ANXCamera from [here](https://camera.aeonax.com/#predownloads) , latest ANXFramework and 48MPFIX or CustLibsQ from [here](https://camera.aeonax.com/#addons). <br>
+* Download latest ANXCamera from [here](https://camera.aeonax.com/#predownloads) , ANXFramework (if you're going to use ANXCamera v190) and 48MPFix (if your device has equal or more than 48MP back camera) or CustLibsQ (if your device has less than 48MP back camera)  from [here](https://camera.aeonax.com/#addons). <br>
 * Flash the downloaded archives in Magisk Manager. <br>
 * Reboot and enjoy. <br>
 * Install ANXCamera Pro from [here](https://play.google.com/store/apps/details?id=com.aeonax.camerapro).<br>
