@@ -78,19 +78,19 @@ Yes, ANXCamera v185R supports Android R.
 
 ## Devices list
 Updated wiki's
-* [begonia](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-8-Pro-%23begonia)
-* [beryllium](https://github.com/nckmml/ANXCamera/wiki/Poco-F1-%23beryllium)
-* [cepheus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-%23cepheus)
-* [dipper](https://github.com/nckmml/ANXCamera/wiki/Mi-8-%23dipper)
-* [grus](https://github.com/nckmml/ANXCamera/wiki/Mi-9-SE-%23grus)
-* [lavender](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-7-%23lavender)
-* [onc/onclite](https://github.com/nckmml/ANXCamera/wiki/Redmi-7-%23onc-%23onclite)
-* [perseus](https://github.com/nckmml/ANXCamera/wiki/Mi-Mix-3-%23perseus)
-* [phoenix](https://github.com/nckmml/ANXCamera/wiki/Redmi-K30-4G-%23phoenix)
-* [polaris](https://github.com/nckmml/ANXCamera/wiki/Mi-Mix-2S-%23polaris)
-* [pyxis](https://github.com/nckmml/ANXCamera/wiki/Mi-9-Lite-%23pyxis)
-* [raphael](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-Pro-&-Mi-9T-Pro-(raphael))
-* [violet](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-7-Pro-%23violet)
+* [begonia - A10](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-8-Pro-%23begonia)
+* [beryllium - A10](https://github.com/nckmml/ANXCamera/wiki/Poco-F1-%23beryllium)
+* [cepheus - A10](https://github.com/nckmml/ANXCamera/wiki/Mi-9-%23cepheus)
+* [dipper - A10](https://github.com/nckmml/ANXCamera/wiki/Mi-8-%23dipper)
+* [grus - A10](https://github.com/nckmml/ANXCamera/wiki/Mi-9-SE-%23grus)
+* [lavender - A10](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-7-%23lavender)
+* [onc/onclite - A10](https://github.com/nckmml/ANXCamera/wiki/Redmi-7-%23onc-%23onclite)
+* [perseus - A10](https://github.com/nckmml/ANXCamera/wiki/Mi-Mix-3-%23perseus)
+* [phoenix - A11](https://github.com/nckmml/ANXCamera/wiki/Redmi-K30-4G-%23phoenix)
+* [polaris - A10](https://github.com/nckmml/ANXCamera/wiki/Mi-Mix-2S-%23polaris)
+* [pyxis - A10](https://github.com/nckmml/ANXCamera/wiki/Mi-9-Lite-%23pyxis)
+* [raphael - A10](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-Pro-&-Mi-9T-Pro-(raphael))
+* [violet - A10](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-7-Pro-%23violet)
 
 Outdated wiki's
 * [davinci](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-&-Mi-9T-(davinci))
