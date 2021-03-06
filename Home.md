@@ -73,7 +73,7 @@ Updated wiki's
 * [lavender](https://github.com/nckmml/ANXCamera/wiki/Redmi-Note-7-%23lavender)
 * [onc/onclite](https://github.com/nckmml/ANXCamera/wiki/Redmi-7-%23onc-%23onclite)
 * [perseus](https://github.com/nckmml/ANXCamera/wiki/Mi-Mix-3-%23perseus)
-* [phoenix](https://github.com/ANXCamera/wiki/)
+* [phoenix](https://github.com/nckmml/ANXCamera/wiki/Redmi-K30-4G-%23phoenix)
 * [polaris](https://github.com/nckmml/ANXCamera/wiki/Mi-Mix-2S-%23polaris)
 * [pyxis](https://github.com/nckmml/ANXCamera/wiki/Mi-9-Lite-%23pyxis)
 * [raphael](https://github.com/nckmml/ANXCamera/wiki/Redmi-K20-Pro-&-Mi-9T-Pro-(raphael))
