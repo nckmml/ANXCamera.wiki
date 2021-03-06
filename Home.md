@@ -11,7 +11,7 @@ You can find all changelogs [here](https://github.com/nckmml/ANXCamera/wiki/ANXC
 * You can find the add-ons [here](https://camera.aeonax.com/#addons). <br>
 * You can find ANXCamera Pro [here](https://play.google.com/store/apps/details?id=com.aeonax.camerapro).
 
-# How to install ANXCamera on R?
+## How to install ANXCamera on Android R?
 * Check if your device is listed in our updated wiki [here](https://github.com/nckmml/ANXCamera/wiki#devices-list), otherwise try to follow the steps below. <br>
 * Make a backup of your data. <br>
 * In case your phone is encrypted, momentarily remove your pin/password of the lockscreen, so the recovery didn't ask for it. <br>
