@@ -1,3 +1,10 @@
+## v185R - AOSP R:
+* Watermark now says ANXCamera by default (whoo!)
+* Added support for a few more devices (I don't know which)
+* Disabled Hand gesture by default for all (no more front cam crash)
+* Dropped document mode (that needs some more adjustments for R, maybe in another update)
+* Some more stuff I might have forgotten about
+
 ## v190 - AOSP 10:
 * Complete re-port from Poco F2 Pro 20.7.2 <br>
 * Introducing new long exposure feature as recently featured on [xda-developers](https://www.xda-developers.com/xiaomi-testing-google-camera-astrophotography-mode-miui-12-camera/) <br>
