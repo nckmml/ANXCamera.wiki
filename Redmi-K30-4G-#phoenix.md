@@ -12,7 +12,7 @@
 
  ## Tested Versions
 * ANXCamera v185R: Almost fully working. 
-* Tested by [@BuildBotOP](https://t.me/BuildBotOP) with crDroid ROM.
+* Tested by [@BuildBotOP](https://t.me/BuildBotOP) with AncientOS ROM.
 
 <br> **Bugs:** <br>
 
