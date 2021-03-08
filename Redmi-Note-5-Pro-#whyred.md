@@ -1,4 +1,4 @@
-![**Redmi Note 5 Pro #whyred**](https://i.ibb.co/r788vCr/nwdn-file-temp-1615189709252.jpg)
+![**Redmi Note 5 Pro #whyred**](https://i.ibb.co/FWshFb2/kisspng-xiaomi-redmi-note-5-pro-smartphone-redmi-note-5-5b338682bd1889-8643684415301034267746.png)
 
  ## Compatible Roms
 * Bug and working features may be vary from different rom/kernel
