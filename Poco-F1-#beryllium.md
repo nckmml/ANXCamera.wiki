@@ -1,4 +1,4 @@
-![**Poco F1 #beryllium**](https://i.ibb.co/FWshFb2/kisspng-xiaomi-redmi-note-5-pro-smartphone-redmi-note-5-5b338682bd1889-8643684415301034267746.png)
+![**Poco F1 #beryllium**](https://i.ibb.co/2W6V8TY/68747470733a2f2f692e6962622e636f2f5763385a4a63332f706e676b65792d636f6d2d6c6172612d63726f66742d706e67.png)
 
  ## Compatible Roms
 * Should work with all AOSP 10 rom
